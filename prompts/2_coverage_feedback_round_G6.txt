@@ -1,0 +1,11 @@
+The Python module `<module>` is shown below with line numbers. The existing tests for `<function>` do not execute these lines: <line ranges> and these branches: <from>-><to>.
+Write NEW pytest test functions that execute them.
+Rules:
+- Import what you need from the module; never copy or redefine code from it.
+- Use concrete assertions on return values.
+- Write many small test functions, each checking one behaviour.
+- Return only the NEW tests, as a complete test file, in a single ```python code block.
+
+```python
+<module source with line numbers>
+```

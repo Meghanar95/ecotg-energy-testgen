@@ -1,0 +1,16 @@
+The Python module `<module>` is shown below. Write a pytest test module for its function `<function>`.
+Rules:
+- Import what you need from the module (for example `from <module> import <function>`); never copy or redefine code from it.
+- Cover every branch of `<function>`, including error cases, with concrete assertions on return values.
+- Write many small test functions, each checking one behaviour, so that one wrong expectation does not hide the others.
+- Do not repeat the module's code in your answer.
+- Return the whole test file in a single ```python code block and nothing else.
+
+```python
+<module source>
+```
+
+An earlier attempt at tests for this function failed with these errors; avoid the same mistakes (check expected values carefully against the code):
+```
+<pytest errors of the last failed round>
+```

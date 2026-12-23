@@ -1,0 +1,12 @@
+The Python module `<module>` is shown below with line numbers. The existing tests for `<function>` still pass when the code is changed in these ways, so they would miss these bugs:
+- line <n>: `<original>` changed to `<mutated>`
+Write NEW pytest test functions that pass on the original code but fail on each changed version.
+Rules:
+- Import what you need from the module; never copy or redefine code from it.
+- Use concrete assertions on return values.
+- Write many small test functions, each checking one behaviour.
+- Return only the NEW tests, as a complete test file, in a single ```python code block.
+
+```python
+<module source with line numbers>
+```
