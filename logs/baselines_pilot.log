@@ -1,0 +1,56 @@
+=== Fri Dec 18 08:34:26 UTC 2026 G5 hybrid (Pynguin 60 s + 7B on uncovered lines) ===
+hybrid-qwen-coder-7b-p60 rep0: 10 subjects, 10 to do
+
+idle power: GPU 31.2 W, CPU 91.9 W
+[1/10] ult_13355 cc=11: no_output, kept 0 dropped 0, feedback 1/2 kept, 57.7s, net 5.278 Wh
+[2/10] ult_12521 cc=10: ok, kept 6 dropped 0, feedback 1/1 kept, 70.6s, net 1.041 Wh
+[3/10] ult_3137 cc=14: ok, kept 15 dropped 0, feedback 0/1 kept, 80.4s, net 1.598 Wh
+[4/10] ult_11633 cc=22: ok, kept 3 dropped 0, feedback 3/3 kept, 194.6s, net 12.883 Wh
+[5/10] ult_1391 cc=12: ok, kept 6 dropped 0, feedback 1/1 kept, 82.9s, net 2.400 Wh
+[6/10] ult_1287 cc=13: ok, kept 7 dropped 0, feedback 1/2 kept, 99.4s, net 3.858 Wh
+[7/10] ult_1021 cc=13: ok, kept 5 dropped 0, feedback 0/1 kept, 101.3s, net 4.184 Wh
+[8/10] ult_1844 cc=14: ok, kept 3 dropped 0, feedback 1/2 kept, 102.6s, net 4.470 Wh
+[9/10] ult_11632 cc=14: ok, kept 2 dropped 0, feedback 1/2 kept, 109.4s, net 4.878 Wh
+[10/10] ult_2043 cc=11: ok, kept 3 dropped 0, feedback 1/1 kept, 93.0s, net 3.442 Wh
+=== Fri Dec 18 08:54:18 UTC 2026 G6 coverup (32B, uncovered lines/branches) ===
+coverup-qwen-coder-32b-awq rep0: 10 subjects, 10 to do
+
+idle power: GPU 36.8 W, CPU 94.9 W
+[1/10] ult_13355 cc=11: partial, kept 6 dropped 8, feedback 0/1 kept, 105.3s, net 9.807 Wh
+[2/10] ult_12521 cc=10: partial, kept 9 dropped 1, feedback 0/0 kept, 54.6s, net 5.099 Wh
+[3/10] ult_3137 cc=14: ok, kept 13 dropped 0, feedback 0/0 kept, 40.7s, net 3.830 Wh
+[4/10] ult_11633 cc=22: partial, kept 6 dropped 11, feedback 0/1 kept, 154.7s, net 14.925 Wh
+[5/10] ult_1391 cc=12: partial, kept 8 dropped 4, feedback 0/1 kept, 61.6s, net 5.818 Wh
+[6/10] ult_1287 cc=13: partial, kept 8 dropped 3, feedback 1/2 kept, 95.7s, net 9.083 Wh
+[7/10] ult_1021 cc=13: partial, kept 3 dropped 11, feedback 0/1 kept, 122.6s, net 11.773 Wh
+[8/10] ult_1844 cc=14: ok, kept 11 dropped 0, feedback 0/0 kept, 56.6s, net 5.458 Wh
+[9/10] ult_11632 cc=14: partial, kept 7 dropped 11, feedback 1/1 kept, 98.8s, net 9.482 Wh
+[10/10] ult_2043 cc=11: partial, kept 12 dropped 1, feedback 0/0 kept, 44.7s, net 4.274 Wh
+=== Fri Dec 18 09:11:18 UTC 2026 G7 mutgen (32B, surviving mutants) ===
+mutgen-qwen-coder-32b-awq rep0: 10 subjects, 10 to do
+
+idle power: GPU 40.5 W, CPU 103.6 W
+[1/10] ult_13355 cc=11: partial, kept 5 dropped 5, feedback 1/2 kept, 185.3s, net 17.250 Wh
+[2/10] ult_12521 cc=10: partial, kept 9 dropped 1, feedback 0/0 kept, 55.9s, net 5.229 Wh
+[3/10] ult_3137 cc=14: ok, kept 13 dropped 0, feedback 0/1 kept, 71.6s, net 6.702 Wh
+[4/10] ult_11633 cc=22: partial, kept 6 dropped 11, feedback 1/2 kept, 219.3s, net 20.551 Wh
+[5/10] ult_1391 cc=12: partial, kept 8 dropped 4, feedback 0/0 kept, 40.7s, net 3.788 Wh
+[6/10] ult_1287 cc=13: partial, kept 8 dropped 3, feedback 0/1 kept, 90.1s, net 8.499 Wh
+[7/10] ult_1021 cc=13: partial, kept 3 dropped 11, feedback 1/2 kept, 220.1s, net 20.883 Wh
+[8/10] ult_1844 cc=14: ok, kept 11 dropped 0, feedback 0/0 kept, 57.2s, net 5.434 Wh
+[9/10] ult_11632 cc=14: partial, kept 8 dropped 12, feedback 0/1 kept, 143.6s, net 13.668 Wh
+[10/10] ult_2043 cc=11: partial, kept 12 dropped 1, feedback 0/0 kept, 45.3s, net 4.261 Wh
+=== Fri Dec 18 09:31:41 UTC 2026 Evaluation of all generators (coverage + Cosmic Ray) ===
+evaluating 70 suites with 32 workers
+
+generator                n   net Wh  line%  branch%   mut%
+coverup-qwen-coder-32b-awq  10    7.955   83.5     78.4   67.7
+hybrid-qwen-coder-7b-p60  10    4.403   83.0     79.3   52.4
+mutgen-qwen-coder-32b-awq  10   10.627   89.8     85.1   72.1
+pynguin60               10    0.409   61.5     50.2   28.6
+qwen-coder-1.5b         10    1.740   13.7      9.6    7.1
+qwen-coder-32b-awq      10    5.613   81.3     75.1   65.3
+qwen-coder-7b           10    4.514   64.8     57.6   44.3
+
+results: /home/administrator/ecotg/runs/pilot/results.csv
+=== Fri Dec 18 09:34:41 UTC 2026 baselines pilot finished ===

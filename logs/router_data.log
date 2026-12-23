@@ -1,0 +1,437 @@
+=== Fri Dec 18 09:59:34 UTC 2026 A) Pynguin on 100 router functions ===
+pynguin60 rep0: 100 subjects, 100 to do
+idle power: GPU 19.7 W, CPU 91.8 W
+[1/100] ult_15200 cc=12: ok, kept 2 dropped 0, 62.9s, net 0.563 Wh
+[2/100] ult_16750 cc=22: ok, kept 4 dropped 0, 62.3s, net 0.460 Wh
+[3/100] ult_17758 cc=10: ok, kept 2 dropped 0, 62.6s, net 0.402 Wh
+[4/100] ult_4789 cc=11: ok, kept 1 dropped 0, 77.5s, net 0.405 Wh
+[5/100] ult_14278 cc=13: ok, kept 10 dropped 0, 57.1s, net 0.204 Wh
+[6/100] ult_9379 cc=13: ok, kept 5 dropped 0, 62.0s, net 0.378 Wh
+[7/100] ult_16187 cc=12: ok, kept 1 dropped 0, 61.4s, net 0.457 Wh
+[8/100] ult_9099 cc=12: ok, kept 1 dropped 0, 61.8s, net 0.393 Wh
+[9/100] ult_14692 cc=10: ok, kept 6 dropped 0, 4.4s, net 0.022 Wh
+[10/100] ult_11583 cc=14: ok, kept 3 dropped 0, 62.0s, net 0.297 Wh
+[11/100] ult_8341 cc=27: ok, kept 8 dropped 0, 63.0s, net 0.273 Wh
+[12/100] ult_14368 cc=10: ok, kept 7 dropped 0, 44.0s, net 0.213 Wh
+[13/100] ult_3200 cc=17: ok, kept 4 dropped 0, 62.1s, net 0.332 Wh
+[14/100] ult_1394 cc=16: ok, kept 15 dropped 0, 62.8s, net 0.330 Wh
+[15/100] ult_13636 cc=16: ok, kept 3 dropped 0, 62.0s, net 0.242 Wh
+[16/100] ult_13971 cc=12: ok, kept 3 dropped 0, 38.6s, net 0.181 Wh
+[17/100] ult_7085 cc=15: ok, kept 9 dropped 0, 62.3s, net 0.286 Wh
+[18/100] ult_10255 cc=10: ok, kept 11 dropped 0, 45.8s, net 0.162 Wh
+[19/100] ult_5705 cc=26: no_output, kept 0 dropped 0, 1.1s, net 0.002 Wh
+[20/100] ult_1887 cc=20: ok, kept 11 dropped 0, 79.3s, net 0.332 Wh
+[21/100] ult_4264 cc=17: ok, kept 4 dropped 0, 62.2s, net 0.288 Wh
+[22/100] ult_15922 cc=11: ok, kept 1 dropped 0, 138.2s, net 0.684 Wh
+[23/100] ult_11819 cc=22: ok, kept 14 dropped 0, 66.7s, net 0.375 Wh
+[24/100] ult_9914 cc=16: ok, kept 7 dropped 0, 63.1s, net 0.440 Wh
+[25/100] ult_17145 cc=13: ok, kept 13 dropped 0, 16.3s, net 0.078 Wh
+[26/100] ult_5250 cc=11: no_output, kept 0 dropped 0, 1.1s, net 0.004 Wh
+[27/100] ult_3031 cc=12: no_output, kept 0 dropped 0, 1.1s, net 0.004 Wh
+[28/100] ult_17202 cc=16: ok, kept 9 dropped 0, 62.3s, net 0.324 Wh
+[29/100] ult_7037 cc=15: ok, kept 5 dropped 0, 62.2s, net 0.294 Wh
+[30/100] ult_13156 cc=14: ok, kept 13 dropped 0, 5.7s, net 0.022 Wh
+[31/100] ult_8483 cc=21: ok, kept 6 dropped 0, 66.5s, net 0.314 Wh
+[32/100] ult_808 cc=11: ok, kept 4 dropped 0, 62.0s, net 0.304 Wh
+[33/100] ult_7119 cc=12: no_output, kept 0 dropped 0, 1.1s, net 0.005 Wh
+[34/100] ult_11898 cc=25: ok, kept 11 dropped 0, 63.7s, net 0.289 Wh
+[35/100] ult_11742 cc=28: ok, kept 12 dropped 0, 63.8s, net 0.306 Wh
+[36/100] ult_681 cc=13: ok, kept 6 dropped 0, 62.3s, net 0.284 Wh
+[37/100] ult_6970 cc=19: ok, kept 19 dropped 0, 62.6s, net 0.327 Wh
+[38/100] ult_13532 cc=18: ok, kept 2 dropped 0, 62.0s, net 0.321 Wh
+[39/100] ult_15325 cc=10: ok, kept 4 dropped 0, 65.1s, net 0.316 Wh
+[40/100] ult_8936 cc=12: ok, kept 2 dropped 0, 62.3s, net 0.223 Wh
+[41/100] ult_15624 cc=14: ok, kept 6 dropped 0, 65.7s, net 0.249 Wh
+[42/100] ult_11469 cc=11: ok, kept 3 dropped 0, 90.7s, net 0.424 Wh
+[43/100] ult_8733 cc=13: no_output, kept 0 dropped 0, 1.1s, net 0.004 Wh
+[44/100] ult_12867 cc=36: ok, kept 15 dropped 0, 104.0s, net 0.520 Wh
+[45/100] ult_11532 cc=11: ok, kept 4 dropped 0, 62.0s, net 0.260 Wh
+[46/100] ult_9012 cc=10: ok, kept 1 dropped 0, 61.5s, net 0.313 Wh
+[47/100] ult_15450 cc=11: ok, kept 4 dropped 0, 1.8s, net 0.010 Wh
+[48/100] ult_10589 cc=17: ok, kept 3 dropped 0, 62.6s, net 0.262 Wh
+[49/100] ult_10435 cc=13: ok, kept 8 dropped 0, 62.6s, net 0.245 Wh
+[50/100] ult_2943 cc=16: ok, kept 6 dropped 0, 62.3s, net 0.230 Wh
+[51/100] ult_2437 cc=11: ok, kept 3 dropped 0, 9.1s, net 0.036 Wh
+[52/100] ult_3347 cc=16: ok, kept 3 dropped 0, 4.4s, net 0.018 Wh
+[53/100] ult_9289 cc=15: ok, kept 2 dropped 0, 61.8s, net 0.330 Wh
+[54/100] ult_5771 cc=19: ok, kept 10 dropped 0, 63.5s, net 0.268 Wh
+[55/100] ult_11083 cc=10: ok, kept 6 dropped 0, 62.0s, net 0.224 Wh
+[56/100] ult_3138 cc=11: ok, kept 1 dropped 0, 61.6s, net 0.355 Wh
+[57/100] ult_10140 cc=10: ok, kept 2 dropped 0, 61.8s, net 0.303 Wh
+[58/100] ult_16093 cc=12: ok, kept 2 dropped 0, 62.0s, net 0.264 Wh
+[59/100] ult_16294 cc=10: ok, kept 3 dropped 0, 2.4s, net 0.009 Wh
+[60/100] ult_15714 cc=11: ok, kept 7 dropped 0, 8.1s, net 0.037 Wh
+[61/100] ult_10253 cc=14: no_output, kept 0 dropped 0, 1.1s, net 0.004 Wh
+[62/100] ult_6879 cc=17: ok, kept 8 dropped 0, 63.1s, net 0.294 Wh
+[63/100] ult_7284 cc=12: ok, kept 7 dropped 0, 62.6s, net 0.265 Wh
+[64/100] ult_9055 cc=32: ok, kept 3 dropped 0, 63.6s, net 0.146 Wh
+[65/100] ult_18090 cc=14: ok, kept 10 dropped 0, 24.1s, net 0.094 Wh
+[66/100] ult_10 cc=12: ok, kept 8 dropped 0, 7.2s, net 0.028 Wh
+[67/100] ult_2920 cc=11: ok, kept 3 dropped 0, 62.0s, net 0.217 Wh
+[68/100] ult_15344 cc=13: ok, kept 5 dropped 0, 62.0s, net 0.214 Wh
+[69/100] ult_1546 cc=11: ok, kept 6 dropped 0, 62.0s, net 0.208 Wh
+[70/100] ult_1372 cc=19: ok, kept 16 dropped 0, 68.5s, net 0.296 Wh
+[71/100] ult_8497 cc=20: ok, kept 15 dropped 0, 93.8s, net 0.392 Wh
+[72/100] ult_16941 cc=13: ok, kept 2 dropped 0, 1.6s, net 0.006 Wh
+[73/100] ult_16702 cc=34: ok, kept 5 dropped 0, 63.9s, net 0.245 Wh
+[74/100] ult_13096 cc=14: ok, kept 5 dropped 0, 61.8s, net 0.284 Wh
+[75/100] ult_17782 cc=19: ok, kept 2 dropped 0, 62.1s, net 0.287 Wh
+[76/100] ult_2200 cc=12: ok, kept 1 dropped 0, 61.5s, net 0.299 Wh
+[77/100] ult_13762 cc=10: ok, kept 6 dropped 0, 5.7s, net 0.028 Wh
+[78/100] ult_14399 cc=12: ok, kept 6 dropped 0, 62.8s, net 0.251 Wh
+[79/100] ult_13716 cc=11: ok, kept 5 dropped 0, 63.2s, net 0.237 Wh
+[80/100] ult_3373 cc=13: ok, kept 8 dropped 0, 63.1s, net 0.211 Wh
+[81/100] ult_17696 cc=10: ok, kept 7 dropped 0, 70.6s, net 0.296 Wh
+[82/100] ult_9779 cc=14: ok, kept 10 dropped 0, 62.8s, net 0.258 Wh
+[83/100] ult_10159 cc=10: no_output, kept 0 dropped 0, 1.1s, net 0.003 Wh
+[84/100] ult_6474 cc=11: ok, kept 11 dropped 0, 31.6s, net 0.142 Wh
+[85/100] ult_16880 cc=12: no_output, kept 0 dropped 0, 1.1s, net 0.005 Wh
+[86/100] ult_14054 cc=16: ok, kept 7 dropped 0, 2.4s, net 0.007 Wh
+[87/100] ult_17838 cc=10: ok, kept 5 dropped 0, 61.8s, net 0.265 Wh
+[88/100] ult_10644 cc=11: ok, kept 2 dropped 0, 62.1s, net 0.313 Wh
+[89/100] ult_10882 cc=10: ok, kept 3 dropped 0, 61.9s, net 0.266 Wh
+[90/100] ult_14835 cc=10: ok, kept 6 dropped 0, 83.8s, net 0.373 Wh
+[91/100] ult_12056 cc=25: ok, kept 8 dropped 0, 65.7s, net 0.232 Wh
+[92/100] ult_2584 cc=12: ok, kept 3 dropped 0, 61.8s, net 0.234 Wh
+[93/100] ult_12331 cc=12: ok, kept 12 dropped 0, 65.2s, net 0.252 Wh
+[94/100] ult_4148 cc=10: ok, kept 2 dropped 0, 61.6s, net 0.326 Wh
+[95/100] ult_17204 cc=12: ok, kept 1 dropped 0, 252.1s, net 1.227 Wh
+[96/100] ult_7933 cc=12: ok, kept 1 dropped 0, 61.8s, net 0.338 Wh
+[97/100] ult_4435 cc=13: ok, kept 8 dropped 0, 62.1s, net 0.262 Wh
+[98/100] ult_11062 cc=10: ok, kept 2 dropped 0, 61.6s, net 0.338 Wh
+[99/100] ult_11651 cc=18: ok, kept 2 dropped 0, 62.3s, net 0.287 Wh
+[100/100] ult_9173 cc=10: ok, kept 10 dropped 0, 4.7s, net 0.018 Wh
+=== Fri Dec 18 11:28:58 UTC 2026 B) residual round with qwen-coder-7b ===
+probe-qwen-coder-7b-from-pynguin60 rep0: 100 subjects, 100 to do
+
+idle power: GPU 31.5 W, CPU 90.9 W
+[1/100] ult_15200 cc=12: survivors 20->7, cov 7->12, kept=True, 23.3s, net 2.024 Wh
+[2/100] ult_16750 cc=22: survivors 19->10, cov 30->88, kept=True, 40.1s, net 3.721 Wh
+[3/100] ult_17758 cc=10: survivors 19->16, cov 11->25, kept=True, 30.3s, net 2.812 Wh
+[4/100] ult_4789 cc=11: survivors 20->20, cov 10->10, kept=False, 34.4s, net 3.248 Wh
+[5/100] ult_14278 cc=13: survivors 15->14, cov 22->22, kept=True, 45.6s, net 4.291 Wh
+[6/100] ult_9379 cc=13: survivors 17->2, cov 42->44, kept=True, 39.1s, net 3.687 Wh
+[7/100] ult_16187 cc=12: survivors 6->6, cov 3->3, kept=False, 36.2s, net 3.436 Wh
+[8/100] ult_9099 cc=12: survivors 10->10, cov 2->2, kept=False, 49.7s, net 4.758 Wh
+<unknown>:4: SyntaxWarning: invalid escape sequence '\]'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\]'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\]'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\]'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\]'
+[9/100] ult_14692 cc=10: survivors 0->0, cov 11->11, kept=False, 0.8s, net 0.029 Wh
+[10/100] ult_11583 cc=14: survivors 20->12, cov 12->14, kept=True, 58.4s, net 5.526 Wh
+[11/100] ult_8341 cc=27: survivors 14->0, cov 59->86, kept=True, 16.6s, net 1.512 Wh
+[12/100] ult_14368 cc=10: survivors 0->0, cov 39->39, kept=False, 0.8s, net 0.031 Wh
+[13/100] ult_3200 cc=17: survivors 19->2, cov 14->20, kept=True, 21.8s, net 2.001 Wh
+[14/100] ult_1394 cc=16: survivors 15->0, cov 105->107, kept=True, 9.8s, net 0.851 Wh
+[15/100] ult_13636 cc=16: survivors 16->16, cov 45->45, kept=False, 38.1s, net 3.642 Wh
+[16/100] ult_13971 cc=12: survivors 18->18, cov 65->65, kept=False, 42.9s, net 4.133 Wh
+[17/100] ult_7085 cc=15: survivors 4->4, cov 23->23, kept=False, 31.3s, net 2.953 Wh
+[18/100] ult_10255 cc=10: survivors 2->0, cov 46->46, kept=True, 36.2s, net 3.444 Wh
+[19/100] ult_5705 cc=26: survivors 20->9, cov 0->63, kept=True, 33.8s, net 3.259 Wh
+[20/100] ult_1887 cc=20: survivors 11->11, cov 62->62, kept=False, 31.1s, net 2.948 Wh
+[21/100] ult_4264 cc=17: survivors 20->20, cov 5->5, kept=False, 49.9s, net 4.824 Wh
+[22/100] ult_15922 cc=11: survivors 20->20, cov 17->17, kept=False, 56.2s, net 5.454 Wh
+[23/100] ult_11819 cc=22: survivors 19->19, cov 72->72, kept=False, 12.8s, net 1.141 Wh
+[24/100] ult_9914 cc=16: survivors 3->3, cov 66->66, kept=False, 49.2s, net 4.739 Wh
+[25/100] ult_17145 cc=13: survivors 16->14, cov 34->34, kept=True, 39.4s, net 3.732 Wh
+[26/100] ult_5250 cc=11: survivors 20->17, cov 0->30, kept=True, 39.3s, net 3.814 Wh
+[27/100] ult_3031 cc=12: survivors 20->0, cov 0->24, kept=True, 25.9s, net 2.494 Wh
+[28/100] ult_17202 cc=16: survivors 12->8, cov 48->48, kept=True, 32.8s, net 3.131 Wh
+[29/100] ult_7037 cc=15: survivors 16->9, cov 30->37, kept=True, 33.6s, net 3.199 Wh
+[30/100] ult_13156 cc=14: survivors 0->0, cov 40->40, kept=False, 0.8s, net 0.036 Wh
+[31/100] ult_8483 cc=21: survivors 16->16, cov 50->50, kept=False, 32.3s, net 3.081 Wh
+[32/100] ult_808 cc=11: survivors 20->7, cov 19->37, kept=True, 50.5s, net 4.938 Wh
+[33/100] ult_7119 cc=12: survivors 20->5, cov 0->57, kept=True, 28.7s, net 2.803 Wh
+[34/100] ult_11898 cc=25: survivors 13->13, cov 51->51, kept=False, 42.9s, net 4.194 Wh
+[35/100] ult_11742 cc=28: survivors 6->6, cov 51->51, kept=False, 30.9s, net 2.926 Wh
+[36/100] ult_681 cc=13: survivors 17->17, cov 43->43, kept=False, 45.1s, net 4.369 Wh
+[37/100] ult_6970 cc=19: survivors 14->14, cov 76->76, kept=False, 30.1s, net 2.903 Wh
+[38/100] ult_13532 cc=18: survivors 18->17, cov 21->21, kept=True, 49.7s, net 4.853 Wh
+[39/100] ult_15325 cc=10: survivors 14->13, cov 41->43, kept=True, 32.3s, net 3.112 Wh
+[40/100] ult_8936 cc=12: survivors 0->0, cov 34->34, kept=False, 1.1s, net 0.053 Wh
+[41/100] ult_15624 cc=14: survivors 20->20, cov 31->31, kept=False, 38.1s, net 3.628 Wh
+[42/100] ult_11469 cc=11: survivors 14->13, cov 42->42, kept=True, 20.7s, net 1.938 Wh
+[43/100] ult_8733 cc=13: survivors 12->0, cov 0->47, kept=True, 10.1s, net 0.958 Wh
+[rank0]:   File "/home/administrator/ecotg/scripts/gen.py", line 637, in <module>
+[rank0]:     main()
+[rank0]:   File "/home/administrator/ecotg/scripts/gen.py", line 593, in main
+[rank0]:     r = residual_round(ctx, work, mod, func, src, names, mutants, 1, st)
+[rank0]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/scripts/gen.py", line 511, in residual_round
+[rank0]:     llm_generate(ctx, work, mod, names, residual_prompt(mod, func, src, lines, branches, surv), out, 1, st)
+[rank0]:   File "/home/administrator/ecotg/scripts/gen.py", line 325, in llm_generate
+[rank0]:     o = llm.chat(msgs, SP(temperature=0.0, max_tokens=max_new, repetition_penalty=1.05))[0].outputs[0]
+[rank0]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/entrypoints/llm.py", line 726, in chat
+[rank0]:     return self._run_chat(
+[rank0]:            ^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/entrypoints/common/offline.py", line 386, in _run_chat
+[rank0]:     self._add_chat_requests(
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/entrypoints/common/offline.py", line 439, in _add_chat_requests
+[rank0]:     return self._render_and_add_requests(
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/entrypoints/common/offline.py", line 564, in _render_and_add_requests
+[rank0]:     raise e
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/entrypoints/common/offline.py", line 550, in _render_and_add_requests
+[rank0]:     for i, prompt in enumerate(prompts):
+[rank0]:                      ^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/entrypoints/common/offline.py", line 441, in <genexpr>
+[rank0]:     self._preprocess_chat_one(
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/entrypoints/common/offline.py", line 239, in _preprocess_chat_one
+[rank0]:     (engine_input,) = self._preprocess_chat(
+[rank0]:                       ^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/entrypoints/common/offline.py", line 218, in _preprocess_chat
+[rank0]:     _, engine_inputs = renderer.render_chat(
+[rank0]:                        ^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/renderers/base.py", line 1567, in render_chat
+[rank0]:     tok_prompts = self.tokenize_prompts(dict_prompts, tok_params)
+[rank0]:                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/renderers/base.py", line 922, in tokenize_prompts
+[rank0]:     return [self.tokenize_prompt(prompt, params) for prompt in prompts]
+[rank0]:             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/renderers/base.py", line 915, in tokenize_prompt
+[rank0]:     return self._tokenize_singleton_prompt(prompt, params)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/renderers/base.py", line 800, in _tokenize_singleton_prompt
+[rank0]:     prompt = params.apply_post_tokenization(self.tokenizer, prompt)  # type: ignore[arg-type]
+[rank0]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/renderers/params.py", line 630, in apply_post_tokenization
+[rank0]:     prompt["prompt_token_ids"] = self._validate_tokens(
+[rank0]:                                  ^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/renderers/params.py", line 601, in _validate_tokens
+[rank0]:     tokens = validator(tokenizer, tokens)
+[rank0]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/renderers/params.py", line 578, in _token_len_check
+[rank0]:     raise VLLMValidationError(
+[rank0]: vllm.exceptions.VLLMValidationError: This model's maximum context length is 4096 tokens. However, your prompt contains at least 4097 input tokens, which exceeds this limit even without any output tokens. Please reduce the length of the input prompt. (parameter=input_tokens, value=4097)
+=== Fri Dec 18 11:55:15 UTC 2026 B) residual round with qwen-coder-32b-awq ===
+probe-qwen-coder-32b-awq-from-pynguin60 rep0: 100 subjects, 100 to do
+
+idle power: GPU 35.4 W, CPU 98.6 W
+[1/100] ult_15200 cc=12: survivors 20->6, cov 7->12, kept=True, 41.7s, net 3.756 Wh
+[2/100] ult_16750 cc=22: survivors 19->11, cov 30->69, kept=True, 50.5s, net 4.656 Wh
+[3/100] ult_17758 cc=10: survivors 19->4, cov 11->29, kept=True, 42.3s, net 3.873 Wh
+[4/100] ult_4789 cc=11: survivors 20->20, cov 10->10, kept=False, 56.4s, net 5.305 Wh
+[5/100] ult_14278 cc=13: survivors 15->10, cov 22->22, kept=True, 65.0s, net 6.113 Wh
+[6/100] ult_9379 cc=13: survivors 17->12, cov 42->44, kept=True, 57.4s, net 5.359 Wh
+[7/100] ult_16187 cc=12: survivors 6->6, cov 3->3, kept=False, 65.5s, net 6.194 Wh
+[8/100] ult_9099 cc=12: survivors 10->8, cov 2->8, kept=True, 62.2s, net 5.790 Wh
+<unknown>:4: SyntaxWarning: invalid escape sequence '\]'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\]'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\]'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\]'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\]'
+[9/100] ult_14692 cc=10: survivors 0->0, cov 11->11, kept=False, 0.8s, net 0.033 Wh
+[10/100] ult_11583 cc=14: survivors 20->7, cov 12->32, kept=True, 62.1s, net 5.809 Wh
+[11/100] ult_8341 cc=27: survivors 14->0, cov 59->87, kept=True, 21.5s, net 1.967 Wh
+[12/100] ult_14368 cc=10: survivors 0->0, cov 39->39, kept=False, 0.8s, net 0.036 Wh
+[13/100] ult_3200 cc=17: survivors 19->1, cov 14->20, kept=True, 30.5s, net 2.823 Wh
+[14/100] ult_1394 cc=16: survivors 15->0, cov 105->107, kept=True, 14.1s, net 1.258 Wh
+[15/100] ult_13636 cc=16: survivors 16->11, cov 45->45, kept=True, 56.7s, net 5.371 Wh
+[16/100] ult_13971 cc=12: survivors 18->14, cov 65->65, kept=True, 55.9s, net 5.257 Wh
+[17/100] ult_7085 cc=15: survivors 4->1, cov 23->26, kept=True, 46.1s, net 4.324 Wh
+[18/100] ult_10255 cc=10: survivors 2->0, cov 46->46, kept=True, 9.1s, net 0.789 Wh
+[19/100] ult_5705 cc=26: survivors 20->3, cov 0->73, kept=True, 52.1s, net 4.982 Wh
+[20/100] ult_1887 cc=20: survivors 11->11, cov 62->62, kept=False, 51.0s, net 4.766 Wh
+[21/100] ult_4264 cc=17: survivors 20->8, cov 5->12, kept=True, 60.9s, net 5.750 Wh
+[22/100] ult_15922 cc=11: survivors 20->9, cov 17->17, kept=True, 48.0s, net 4.488 Wh
+[23/100] ult_11819 cc=22: survivors 19->15, cov 72->72, kept=True, 31.6s, net 2.919 Wh
+[24/100] ult_9914 cc=16: survivors 3->1, cov 66->74, kept=True, 16.4s, net 1.476 Wh
+[25/100] ult_17145 cc=13: survivors 16->8, cov 34->34, kept=True, 63.7s, net 5.990 Wh
+[26/100] ult_5250 cc=11: survivors 20->15, cov 0->28, kept=True, 45.2s, net 4.296 Wh
+[27/100] ult_3031 cc=12: survivors 20->0, cov 0->31, kept=True, 47.6s, net 4.508 Wh
+[28/100] ult_17202 cc=16: survivors 12->7, cov 48->48, kept=True, 63.9s, net 6.062 Wh
+[29/100] ult_7037 cc=15: survivors 16->1, cov 30->41, kept=True, 47.6s, net 4.482 Wh
+[30/100] ult_13156 cc=14: survivors 0->0, cov 40->40, kept=False, 0.8s, net 0.035 Wh
+[31/100] ult_8483 cc=21: survivors 16->15, cov 50->50, kept=True, 59.5s, net 5.585 Wh
+[32/100] ult_808 cc=11: survivors 20->1, cov 19->37, kept=True, 75.9s, net 7.189 Wh
+[33/100] ult_7119 cc=12: survivors 20->1, cov 0->57, kept=True, 45.6s, net 4.312 Wh
+[34/100] ult_11898 cc=25: survivors 13->1, cov 51->71, kept=True, 22.3s, net 2.030 Wh
+[35/100] ult_11742 cc=28: survivors 6->5, cov 51->53, kept=True, 69.6s, net 6.568 Wh
+[36/100] ult_681 cc=13: survivors 17->12, cov 43->44, kept=True, 62.4s, net 5.877 Wh
+[37/100] ult_6970 cc=19: survivors 14->14, cov 76->76, kept=False, 62.1s, net 5.923 Wh
+[38/100] ult_13532 cc=18: survivors 18->12, cov 21->37, kept=True, 63.1s, net 5.957 Wh
+[39/100] ult_15325 cc=10: survivors 14->14, cov 41->43, kept=True, 53.6s, net 5.052 Wh
+[40/100] ult_8936 cc=12: survivors 0->0, cov 34->34, kept=False, 1.1s, net 0.050 Wh
+[41/100] ult_15624 cc=14: survivors 20->15, cov 31->48, kept=True, 49.8s, net 4.615 Wh
+[42/100] ult_11469 cc=11: survivors 14->14, cov 42->42, kept=False, 66.5s, net 6.238 Wh
+[43/100] ult_8733 cc=13: survivors 12->0, cov 0->47, kept=True, 10.4s, net 0.953 Wh
+[rank0]:   File "/home/administrator/ecotg/scripts/gen.py", line 637, in <module>
+[rank0]:     main()
+[rank0]:   File "/home/administrator/ecotg/scripts/gen.py", line 593, in main
+[rank0]:     r = residual_round(ctx, work, mod, func, src, names, mutants, 1, st)
+[rank0]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/scripts/gen.py", line 511, in residual_round
+[rank0]:     llm_generate(ctx, work, mod, names, residual_prompt(mod, func, src, lines, branches, surv), out, 1, st)
+[rank0]:   File "/home/administrator/ecotg/scripts/gen.py", line 325, in llm_generate
+[rank0]:     o = llm.chat(msgs, SP(temperature=0.0, max_tokens=max_new, repetition_penalty=1.05))[0].outputs[0]
+[rank0]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/entrypoints/llm.py", line 726, in chat
+[rank0]:     return self._run_chat(
+[rank0]:            ^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/entrypoints/common/offline.py", line 386, in _run_chat
+[rank0]:     self._add_chat_requests(
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/entrypoints/common/offline.py", line 439, in _add_chat_requests
+[rank0]:     return self._render_and_add_requests(
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/entrypoints/common/offline.py", line 564, in _render_and_add_requests
+[rank0]:     raise e
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/entrypoints/common/offline.py", line 550, in _render_and_add_requests
+[rank0]:     for i, prompt in enumerate(prompts):
+[rank0]:                      ^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/entrypoints/common/offline.py", line 441, in <genexpr>
+[rank0]:     self._preprocess_chat_one(
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/entrypoints/common/offline.py", line 239, in _preprocess_chat_one
+[rank0]:     (engine_input,) = self._preprocess_chat(
+[rank0]:                       ^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/entrypoints/common/offline.py", line 218, in _preprocess_chat
+[rank0]:     _, engine_inputs = renderer.render_chat(
+[rank0]:                        ^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/renderers/base.py", line 1567, in render_chat
+[rank0]:     tok_prompts = self.tokenize_prompts(dict_prompts, tok_params)
+[rank0]:                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/renderers/base.py", line 922, in tokenize_prompts
+[rank0]:     return [self.tokenize_prompt(prompt, params) for prompt in prompts]
+[rank0]:             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/renderers/base.py", line 915, in tokenize_prompt
+[rank0]:     return self._tokenize_singleton_prompt(prompt, params)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/renderers/base.py", line 800, in _tokenize_singleton_prompt
+[rank0]:     prompt = params.apply_post_tokenization(self.tokenizer, prompt)  # type: ignore[arg-type]
+[rank0]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/renderers/params.py", line 630, in apply_post_tokenization
+[rank0]:     prompt["prompt_token_ids"] = self._validate_tokens(
+[rank0]:                                  ^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/renderers/params.py", line 601, in _validate_tokens
+[rank0]:     tokens = validator(tokenizer, tokens)
+[rank0]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/administrator/ecotg/.venv-llm/lib/python3.12/site-packages/vllm/renderers/params.py", line 578, in _token_len_check
+[rank0]:     raise VLLMValidationError(
+[rank0]: vllm.exceptions.VLLMValidationError: This model's maximum context length is 4096 tokens. However, your prompt contains at least 4097 input tokens, which exceeds this limit even without any output tokens. Please reduce the length of the input prompt. (parameter=input_tokens, value=4097)
+=== Fri Dec 18 12:30:12 UTC 2026 router data finished: 86 probe records in logs/probe.jsonl ===
+=== Fri Dec 18 17:28:06 UTC 2026 A) Pynguin on 100 router functions ===
+pynguin60 rep0: 100 subjects, 0 to do
+=== Fri Dec 18 17:28:07 UTC 2026 B) residual round with qwen-coder-7b ===
+probe-qwen-coder-7b-from-pynguin60 rep0: 100 subjects, 57 to do
+
+idle power: GPU 31.2 W, CPU 88.5 W
+[1/57] ult_12867 cc=36: survivors 20->20, cov 125->125, kept=False, 1.6s, net -0.009 Wh
+[2/57] ult_11532 cc=11: survivors 13->5, cov 31->34, kept=True, 33.1s, net 2.995 Wh
+[3/57] ult_9012 cc=10: survivors 20->19, cov 3->16, kept=True, 30.0s, net 2.746 Wh
+[4/57] ult_15450 cc=11: survivors 6->6, cov 19->19, kept=False, 47.1s, net 4.511 Wh
+[5/57] ult_10589 cc=17: survivors 20->20, cov 6->6, kept=False, 44.2s, net 4.441 Wh
+[6/57] ult_10435 cc=13: survivors 10->10, cov 36->36, kept=False, 35.4s, net 3.467 Wh
+[7/57] ult_2943 cc=16: survivors 8->4, cov 34->38, kept=True, 34.1s, net 3.290 Wh
+[8/57] ult_2437 cc=11: survivors 20->20, cov 2->2, kept=False, 38.6s, net 3.660 Wh
+[9/57] ult_3347 cc=16: survivors 20->20, cov 26->26, kept=False, 41.1s, net 3.925 Wh
+[10/57] ult_9289 cc=15: survivors 12->4, cov 18->34, kept=True, 30.6s, net 2.860 Wh
+[11/57] ult_5771 cc=19: survivors 15->12, cov 19->19, kept=True, 53.5s, net 5.085 Wh
+[12/57] ult_11083 cc=10: survivors 9->2, cov 9->15, kept=True, 54.8s, net 5.238 Wh
+[13/57] ult_3138 cc=11: survivors 14->14, cov 25->25, kept=False, 47.3s, net 4.561 Wh
+[14/57] ult_10140 cc=10: survivors 19->19, cov 16->16, kept=False, 24.1s, net 2.272 Wh
+[15/57] ult_16093 cc=12: survivors 20->20, cov 12->12, kept=False, 44.0s, net 4.183 Wh
+[16/57] ult_16294 cc=10: survivors 17->17, cov 14->14, kept=False, 22.8s, net 2.107 Wh
+[17/57] ult_15714 cc=11: survivors 2->0, cov 36->36, kept=True, 8.8s, net 0.739 Wh
+[18/57] ult_10253 cc=14: survivors 20->20, cov 0->5, kept=True, 15.3s, net 1.444 Wh
+[19/57] ult_6879 cc=17: survivors 9->9, cov 48->48, kept=False, 20.0s, net 1.895 Wh
+[20/57] ult_7284 cc=12: survivors 17->17, cov 35->35, kept=False, 51.2s, net 4.906 Wh
+[21/57] ult_9055 cc=32: survivors 19->19, cov 31->31, kept=False, 40.1s, net 3.824 Wh
+[22/57] ult_18090 cc=14: survivors 19->19, cov 36->36, kept=False, 47.4s, net 4.604 Wh
+[23/57] ult_10 cc=12: survivors 9->7, cov 29->29, kept=True, 33.2s, net 3.143 Wh
+[24/57] ult_2920 cc=11: survivors 18->18, cov 13->13, kept=False, 45.3s, net 4.391 Wh
+[25/57] ult_15344 cc=13: survivors 15->15, cov 31->38, kept=True, 43.7s, net 4.177 Wh
+[26/57] ult_1546 cc=11: survivors 2->2, cov 43->43, kept=False, 19.7s, net 1.873 Wh
+[27/57] ult_1372 cc=19: survivors 7->4, cov 43->47, kept=True, 27.2s, net 2.529 Wh
+[28/57] ult_8497 cc=20: survivors 17->15, cov 64->67, kept=True, 83.2s, net 2.913 Wh
+[29/57] ult_16941 cc=13: survivors 12->0, cov 3->3, kept=True, 31.8s, net 3.012 Wh
+[30/57] ult_16702 cc=34: survivors 17->14, cov 22->28, kept=True, 34.2s, net 3.254 Wh
+[31/57] ult_13096 cc=14: survivors 11->11, cov 38->38, kept=False, 50.7s, net 4.934 Wh
+[32/57] ult_17782 cc=19: survivors 19->19, cov 16->16, kept=False, 22.6s, net 2.166 Wh
+[33/57] ult_2200 cc=12: survivors 10->5, cov 4->13, kept=True, 24.6s, net 2.324 Wh
+[34/57] ult_13762 cc=10: survivors 4->4, cov 51->51, kept=False, 14.8s, net 1.374 Wh
+[35/57] ult_14399 cc=12: survivors 3->1, cov 35->43, kept=True, 16.1s, net 1.500 Wh
+[36/57] ult_13716 cc=11: survivors 16->16, cov 33->33, kept=False, 25.9s, net 2.441 Wh
+[37/57] ult_3373 cc=13: survivors 16->16, cov 46->46, kept=False, 43.5s, net 4.244 Wh
+[38/57] ult_17696 cc=10: survivors 14->14, cov 47->47, kept=False, 42.4s, net 1.412 Wh
+[39/57] ult_9779 cc=14: survivors 7->5, cov 37->37, kept=True, 17.1s, net 1.595 Wh
+[40/57] ult_10159 cc=10: survivors 20->20, cov 0->0, kept=False, 27.2s, net 2.676 Wh
+[41/57] ult_6474 cc=11: survivors 10->0, cov 43->43, kept=True, 40.7s, net 3.917 Wh
+[42/57] ult_16880 cc=12: survivors 20->20, cov 0->0, kept=False, 40.9s, net 4.016 Wh
+[43/57] ult_14054 cc=16: survivors 0->0, cov 16->16, kept=False, 0.8s, net 0.033 Wh
+[44/57] ult_17838 cc=10: survivors 9->9, cov 18->18, kept=False, 48.4s, net 4.749 Wh
+[45/57] ult_10644 cc=11: survivors 20->13, cov 6->23, kept=True, 39.7s, net 3.850 Wh
+[46/57] ult_10882 cc=10: survivors 12->0, cov 22->26, kept=True, 19.7s, net 1.844 Wh
+[47/57] ult_14835 cc=10: survivors 9->9, cov 27->27, kept=False, 61.8s, net 6.095 Wh
+[48/57] ult_12056 cc=25: survivors 10->9, cov 35->35, kept=True, 46.3s, net 4.505 Wh
+[49/57] ult_2584 cc=12: survivors 16->16, cov 21->21, kept=False, 33.9s, net 3.325 Wh
+[50/57] ult_12331 cc=12: survivors 6->6, cov 48->48, kept=False, 21.8s, net 2.049 Wh
+[51/57] ult_4148 cc=10: survivors 0->0, cov 36->36, kept=False, 0.8s, net 0.035 Wh
+[52/57] ult_17204 cc=12: survivors 20->20, cov 17->17, kept=False, 41.4s, net 4.046 Wh
+[53/57] ult_7933 cc=12: survivors 20->20, cov 14->14, kept=False, 48.4s, net 4.678 Wh
+[54/57] ult_4435 cc=13: survivors 4->4, cov 46->46, kept=False, 19.4s, net 1.862 Wh
+[55/57] ult_11062 cc=10: survivors 20->14, cov 12->31, kept=True, 37.6s, net 3.635 Wh
+[56/57] ult_11651 cc=18: survivors 20->15, cov 17->43, kept=True, 40.7s, net 3.970 Wh
+[57/57] ult_9173 cc=10: survivors 12->9, cov 30->30, kept=True, 27.2s, net 2.601 Wh
+=== Fri Dec 18 18:03:47 UTC 2026 B) residual round with qwen-coder-32b-awq ===
+probe-qwen-coder-32b-awq-from-pynguin60 rep0: 100 subjects, 57 to do
+
+idle power: GPU 31.8 W, CPU 98.1 W
+[1/57] ult_12867 cc=36: survivors 20->20, cov 125->125, kept=False, 1.1s, net -0.003 Wh
+[2/57] ult_11532 cc=11: survivors 13->8, cov 31->31, kept=True, 47.8s, net 4.390 Wh
+[3/57] ult_9012 cc=10: survivors 20->12, cov 3->27, kept=True, 70.9s, net 6.637 Wh
+[4/57] ult_15450 cc=11: survivors 6->0, cov 19->19, kept=True, 18.7s, net 1.675 Wh
+[5/57] ult_10589 cc=17: survivors 20->20, cov 6->6, kept=False, 56.6s, net 5.307 Wh
+[6/57] ult_10435 cc=13: survivors 10->10, cov 36->36, kept=False, 77.6s, net 7.273 Wh
+[7/57] ult_2943 cc=16: survivors 8->4, cov 34->38, kept=True, 51.0s, net 4.780 Wh
+[8/57] ult_2437 cc=11: survivors 20->20, cov 2->2, kept=False, 57.2s, net 5.428 Wh
+[9/57] ult_3347 cc=16: survivors 20->10, cov 26->26, kept=True, 55.1s, net 5.204 Wh
+[10/57] ult_9289 cc=15: survivors 12->9, cov 18->30, kept=True, 51.5s, net 4.846 Wh
+[11/57] ult_5771 cc=19: survivors 15->14, cov 19->19, kept=True, 68.9s, net 6.527 Wh
+[12/57] ult_11083 cc=10: survivors 9->4, cov 9->15, kept=True, 54.9s, net 5.151 Wh
+[13/57] ult_3138 cc=11: survivors 14->14, cov 25->25, kept=False, 63.7s, net 6.045 Wh
+[14/57] ult_10140 cc=10: survivors 19->13, cov 16->27, kept=True, 64.7s, net 6.130 Wh
+[15/57] ult_16093 cc=12: survivors 20->14, cov 12->62, kept=True, 60.9s, net 5.757 Wh
+[16/57] ult_16294 cc=10: survivors 17->17, cov 14->14, kept=False, 43.0s, net 4.028 Wh
+[17/57] ult_15714 cc=11: survivors 2->0, cov 36->36, kept=True, 15.9s, net 1.423 Wh
+[18/57] ult_10253 cc=14: survivors 20->19, cov 0->17, kept=True, 49.1s, net 4.672 Wh
+[19/57] ult_6879 cc=17: survivors 9->7, cov 48->48, kept=True, 47.4s, net 4.475 Wh
+[20/57] ult_7284 cc=12: survivors 17->8, cov 35->48, kept=True, 57.3s, net 5.408 Wh
+[21/57] ult_9055 cc=32: survivors 19->17, cov 31->31, kept=True, 53.0s, net 4.995 Wh
+[22/57] ult_18090 cc=14: survivors 19->16, cov 36->36, kept=True, 21.3s, net 1.959 Wh
+[23/57] ult_10 cc=12: survivors 9->1, cov 29->29, kept=True, 67.8s, net 6.434 Wh
+[24/57] ult_2920 cc=11: survivors 18->17, cov 13->15, kept=True, 61.6s, net 5.837 Wh
+[25/57] ult_15344 cc=13: survivors 15->15, cov 31->35, kept=True, 47.8s, net 4.476 Wh
+[26/57] ult_1546 cc=11: survivors 2->2, cov 43->43, kept=False, 50.2s, net 4.738 Wh
+[27/57] ult_1372 cc=19: survivors 7->1, cov 43->47, kept=True, 41.5s, net 3.864 Wh
+[28/57] ult_8497 cc=20: survivors 17->8, cov 64->64, kept=True, 109.9s, net 5.230 Wh
+[29/57] ult_16941 cc=13: survivors 12->0, cov 3->3, kept=True, 28.5s, net 2.621 Wh
+[30/57] ult_16702 cc=34: survivors 17->12, cov 22->36, kept=True, 56.4s, net 5.341 Wh
+[31/57] ult_13096 cc=14: survivors 11->9, cov 38->38, kept=True, 57.5s, net 5.457 Wh
+[32/57] ult_17782 cc=19: survivors 19->19, cov 16->16, kept=False, 58.8s, net 5.572 Wh
+[33/57] ult_2200 cc=12: survivors 10->0, cov 4->17, kept=True, 50.4s, net 4.758 Wh
+[34/57] ult_13762 cc=10: survivors 4->1, cov 51->51, kept=True, 32.9s, net 3.065 Wh
+[35/57] ult_14399 cc=12: survivors 3->0, cov 35->43, kept=True, 14.6s, net 1.315 Wh
+[36/57] ult_13716 cc=11: survivors 16->15, cov 33->34, kept=True, 46.3s, net 4.351 Wh
+[37/57] ult_3373 cc=13: survivors 16->14, cov 46->49, kept=True, 36.2s, net 3.416 Wh
+[38/57] ult_17696 cc=10: survivors 14->14, cov 47->47, kept=False, 81.8s, net 5.016 Wh
+[39/57] ult_9779 cc=14: survivors 7->2, cov 37->37, kept=True, 43.5s, net 4.079 Wh
+[40/57] ult_10159 cc=10: survivors 20->11, cov 0->28, kept=True, 69.6s, net 6.662 Wh
+[41/57] ult_6474 cc=11: survivors 10->0, cov 43->43, kept=True, 35.0s, net 3.273 Wh
+[42/57] ult_16880 cc=12: survivors 20->14, cov 0->48, kept=True, 48.9s, net 4.694 Wh
+[43/57] ult_14054 cc=16: survivors 0->0, cov 16->16, kept=False, 0.8s, net 0.035 Wh
+[44/57] ult_17838 cc=10: survivors 9->1, cov 18->31, kept=True, 58.0s, net 5.488 Wh
+[45/57] ult_10644 cc=11: survivors 20->7, cov 6->24, kept=True, 64.0s, net 6.073 Wh
+[46/57] ult_10882 cc=10: survivors 12->0, cov 22->26, kept=True, 50.2s, net 4.725 Wh
+[47/57] ult_14835 cc=10: survivors 9->7, cov 27->27, kept=True, 73.5s, net 6.981 Wh
+[48/57] ult_12056 cc=25: survivors 10->5, cov 35->41, kept=True, 56.1s, net 5.281 Wh
+[49/57] ult_2584 cc=12: survivors 16->16, cov 21->21, kept=False, 42.4s, net 4.066 Wh
+[50/57] ult_12331 cc=12: survivors 6->2, cov 48->48, kept=True, 46.4s, net 4.383 Wh
+[51/57] ult_4148 cc=10: survivors 0->0, cov 36->36, kept=False, 0.8s, net 0.043 Wh
+[52/57] ult_17204 cc=12: survivors 20->16, cov 17->17, kept=True, 43.2s, net 4.101 Wh
+[53/57] ult_7933 cc=12: survivors 20->20, cov 14->14, kept=False, 66.0s, net 6.334 Wh
+[54/57] ult_4435 cc=13: survivors 4->0, cov 46->48, kept=True, 40.9s, net 3.872 Wh
+[55/57] ult_11062 cc=10: survivors 20->10, cov 12->31, kept=True, 51.3s, net 4.833 Wh
+[56/57] ult_11651 cc=18: survivors 20->12, cov 17->48, kept=True, 53.6s, net 5.080 Wh
+[57/57] ult_9173 cc=10: survivors 12->3, cov 30->30, kept=True, 43.8s, net 4.112 Wh
+=== Fri Dec 18 18:53:51 UTC 2026 router data finished: 200 probe records in logs/probe.jsonl ===

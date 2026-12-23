@@ -1,0 +1,595 @@
+=== Sat Dec 19 09:03:57 UTC 2026 1) G4 plain 32B on 100 router functions ===
+qwen-coder-32b-awq rep0: 100 subjects, 100 to do
+
+idle power: GPU 32.7 W, CPU 90.5 W
+[1/100] ult_15200 cc=12: partial, kept 3 dropped 11, 51.5s, net 4.758 Wh
+[2/100] ult_16750 cc=22: ok, kept 8 dropped 0, 67.5s, net 6.394 Wh
+[3/100] ult_17758 cc=10: ok, kept 17 dropped 0, 38.8s, net 3.654 Wh
+[4/100] ult_4789 cc=11: partial, kept 3 dropped 4, 50.3s, net 4.746 Wh
+[5/100] ult_14278 cc=13: partial, kept 7 dropped 2, 79.1s, net 7.501 Wh
+[6/100] ult_9379 cc=13: ok, kept 10 dropped 0, 44.8s, net 4.260 Wh
+[7/100] ult_16187 cc=12: partial, kept 4 dropped 5, 85.9s, net 8.205 Wh
+[8/100] ult_9099 cc=12: partial, kept 1 dropped 9, 71.9s, net 6.840 Wh
+<unknown>:4: SyntaxWarning: invalid escape sequence '\]'
+[9/100] ult_14692 cc=10: partial, kept 10 dropped 12, 54.8s, net 5.263 Wh
+[10/100] ult_11583 cc=14: partial, kept 7 dropped 2, 88.5s, net 8.537 Wh
+[11/100] ult_8341 cc=27: ok, kept 18 dropped 0, 18.7s, net 1.795 Wh
+[12/100] ult_14368 cc=10: partial, kept 7 dropped 10, 45.1s, net 4.340 Wh
+[13/100] ult_3200 cc=17: ok, kept 11 dropped 0, 19.4s, net 1.871 Wh
+[14/100] ult_1394 cc=16: ok, kept 19 dropped 0, 12.5s, net 1.192 Wh
+[15/100] ult_13636 cc=16: partial, kept 8 dropped 2, 53.6s, net 5.206 Wh
+[16/100] ult_13971 cc=12: partial, kept 3 dropped 10, 105.5s, net 10.221 Wh
+[17/100] ult_7085 cc=15: partial, kept 3 dropped 6, 54.8s, net 5.330 Wh
+[18/100] ult_10255 cc=10: ok, kept 10 dropped 0, 12.8s, net 1.226 Wh
+[19/100] ult_5705 cc=26: partial, kept 8 dropped 2, 65.4s, net 6.357 Wh
+[20/100] ult_1887 cc=20: partial, kept 5 dropped 8, 71.4s, net 6.932 Wh
+[21/100] ult_4264 cc=17: ok, kept 10 dropped 0, 38.3s, net 3.708 Wh
+[22/100] ult_15922 cc=11: none_pass, kept 0 dropped 1, 10.3s, net 0.970 Wh
+[23/100] ult_11819 cc=22: partial, kept 16 dropped 5, 77.1s, net 7.497 Wh
+[24/100] ult_9914 cc=16: ok, kept 9 dropped 0, 68.5s, net 6.749 Wh
+[25/100] ult_17145 cc=13: ok, kept 13 dropped 0, 77.8s, net 7.700 Wh
+[26/100] ult_5250 cc=11: partial, kept 2 dropped 10, 61.3s, net 6.052 Wh
+[27/100] ult_3031 cc=12: partial, kept 10 dropped 2, 59.0s, net 5.863 Wh
+[28/100] ult_17202 cc=16: partial, kept 9 dropped 1, 46.1s, net 4.543 Wh
+[29/100] ult_7037 cc=15: ok, kept 11 dropped 0, 44.9s, net 4.400 Wh
+[30/100] ult_13156 cc=14: ok, kept 14 dropped 0, 12.2s, net 1.182 Wh
+[31/100] ult_8483 cc=21: partial, kept 4 dropped 4, 51.3s, net 5.026 Wh
+[32/100] ult_808 cc=11: partial, kept 5 dropped 5, 85.1s, net 8.346 Wh
+[33/100] ult_7119 cc=12: partial, kept 19 dropped 3, 106.7s, net 10.473 Wh
+[34/100] ult_11898 cc=25: partial, kept 8 dropped 1, 82.4s, net 8.105 Wh
+[35/100] ult_11742 cc=28: ok, kept 12 dropped 0, 13.8s, net 1.337 Wh
+[36/100] ult_681 cc=13: ok, kept 11 dropped 0, 30.5s, net 3.008 Wh
+[37/100] ult_6970 cc=19: none_pass, kept 0 dropped 37, 96.4s, net 9.540 Wh
+[38/100] ult_13532 cc=18: partial, kept 8 dropped 3, 65.9s, net 6.522 Wh
+[39/100] ult_15325 cc=10: partial, kept 6 dropped 19, 64.6s, net 6.438 Wh
+[40/100] ult_8936 cc=12: partial, kept 2 dropped 1, 76.0s, net 7.542 Wh
+[41/100] ult_15624 cc=14: partial, kept 8 dropped 4, 94.2s, net 9.287 Wh
+[42/100] ult_11469 cc=11: ok, kept 18 dropped 0, 39.8s, net 3.917 Wh
+[43/100] ult_8733 cc=13: partial, kept 12 dropped 1, 33.9s, net 3.316 Wh
+[44/100] ult_12867 cc=36: no_output, kept 0 dropped 0, 0.3s, net 0.010 Wh
+[45/100] ult_11532 cc=11: partial, kept 5 dropped 6, 56.1s, net 5.548 Wh
+[46/100] ult_9012 cc=10: partial, kept 9 dropped 2, 113.0s, net 11.177 Wh
+[47/100] ult_15450 cc=11: partial, kept 9 dropped 1, 22.3s, net 2.176 Wh
+[48/100] ult_10589 cc=17: partial, kept 8 dropped 2, 98.1s, net 9.778 Wh
+[49/100] ult_10435 cc=13: partial, kept 3 dropped 5, 46.1s, net 4.589 Wh
+[50/100] ult_2943 cc=16: partial, kept 7 dropped 7, 64.0s, net 6.293 Wh
+[51/100] ult_2437 cc=11: partial, kept 7 dropped 2, 39.7s, net 3.922 Wh
+[52/100] ult_3347 cc=16: ok, kept 9 dropped 0, 38.6s, net 3.838 Wh
+[53/100] ult_9289 cc=15: partial, kept 8 dropped 8, 51.8s, net 5.090 Wh
+[54/100] ult_5771 cc=19: partial, kept 16 dropped 5, 72.2s, net 7.096 Wh
+[55/100] ult_11083 cc=10: ok, kept 10 dropped 0, 11.1s, net 1.082 Wh
+[56/100] ult_3138 cc=11: partial, kept 7 dropped 4, 67.7s, net 6.695 Wh
+[57/100] ult_10140 cc=10: partial, kept 4 dropped 10, 84.8s, net 8.263 Wh
+[58/100] ult_16093 cc=12: ok, kept 16 dropped 0, 27.7s, net 2.728 Wh
+[59/100] ult_16294 cc=10: partial, kept 3 dropped 3, 54.1s, net 5.349 Wh
+[60/100] ult_15714 cc=11: ok, kept 12 dropped 0, 13.0s, net 1.278 Wh
+[61/100] ult_10253 cc=14: ok, kept 9 dropped 0, 20.2s, net 2.007 Wh
+[62/100] ult_6879 cc=17: partial, kept 6 dropped 5, 36.3s, net 3.566 Wh
+[63/100] ult_7284 cc=12: partial, kept 1 dropped 10, 48.9s, net 4.833 Wh
+[64/100] ult_9055 cc=32: partial, kept 4 dropped 10, 93.9s, net 9.266 Wh
+[65/100] ult_18090 cc=14: partial, kept 8 dropped 3, 61.9s, net 6.183 Wh
+[66/100] ult_10 cc=12: partial, kept 18 dropped 8, 71.4s, net 7.050 Wh
+[67/100] ult_2920 cc=11: partial, kept 12 dropped 1, 70.2s, net 6.977 Wh
+[68/100] ult_15344 cc=13: partial, kept 6 dropped 8, 49.8s, net 4.948 Wh
+[69/100] ult_1546 cc=11: partial, kept 4 dropped 12, 36.5s, net 3.595 Wh
+[70/100] ult_1372 cc=19: partial, kept 12 dropped 8, 56.6s, net 5.587 Wh
+[71/100] ult_8497 cc=20: partial, kept 5 dropped 9, 49.1s, net 4.849 Wh
+[72/100] ult_16941 cc=13: ok, kept 13 dropped 0, 21.3s, net 2.091 Wh
+[73/100] ult_16702 cc=34: partial, kept 8 dropped 3, 42.5s, net 4.144 Wh
+[74/100] ult_13096 cc=14: partial, kept 2 dropped 5, 67.8s, net 6.690 Wh
+[75/100] ult_17782 cc=19: partial, kept 1 dropped 13, 112.5s, net 11.133 Wh
+[76/100] ult_2200 cc=12: ok, kept 9 dropped 0, 22.0s, net 2.161 Wh
+[77/100] ult_13762 cc=10: partial, kept 9 dropped 6, 44.8s, net 4.410 Wh
+[78/100] ult_14399 cc=12: ok, kept 12 dropped 0, 9.1s, net 0.881 Wh
+[79/100] ult_13716 cc=11: partial, kept 18 dropped 1, 60.1s, net 5.910 Wh
+[80/100] ult_3373 cc=13: partial, kept 2 dropped 7, 41.5s, net 4.086 Wh
+[81/100] ult_17696 cc=10: partial, kept 2 dropped 15, 61.2s, net 6.065 Wh
+[82/100] ult_9779 cc=14: partial, kept 13 dropped 3, 48.7s, net 4.836 Wh
+[83/100] ult_10159 cc=10: partial, kept 5 dropped 5, 36.8s, net 3.681 Wh
+[84/100] ult_6474 cc=11: ok, kept 12 dropped 0, 31.3s, net 3.067 Wh
+[85/100] ult_16880 cc=12: partial, kept 8 dropped 18, 65.6s, net 6.486 Wh
+[86/100] ult_14054 cc=16: ok, kept 9 dropped 0, 25.4s, net 2.513 Wh
+[87/100] ult_17838 cc=10: partial, kept 7 dropped 3, 71.4s, net 7.076 Wh
+[88/100] ult_10644 cc=11: partial, kept 6 dropped 1, 52.5s, net 5.178 Wh
+[89/100] ult_10882 cc=10: ok, kept 10 dropped 0, 13.5s, net 1.331 Wh
+[90/100] ult_14835 cc=10: partial, kept 1 dropped 6, 118.7s, net 11.716 Wh
+[91/100] ult_12056 cc=25: partial, kept 15 dropped 17, 105.2s, net 10.319 Wh
+[92/100] ult_2584 cc=12: none_pass, kept 0 dropped 9, 90.3s, net 8.879 Wh
+[93/100] ult_12331 cc=12: partial, kept 9 dropped 3, 38.1s, net 3.744 Wh
+[94/100] ult_4148 cc=10: ok, kept 13 dropped 0, 15.1s, net 1.500 Wh
+[95/100] ult_17204 cc=12: partial, kept 3 dropped 6, 50.4s, net 5.020 Wh
+[96/100] ult_7933 cc=12: partial, kept 4 dropped 4, 47.1s, net 4.621 Wh
+[97/100] ult_4435 cc=13: partial, kept 14 dropped 2, 32.4s, net 3.202 Wh
+[98/100] ult_11062 cc=10: ok, kept 9 dropped 0, 64.4s, net 6.352 Wh
+[99/100] ult_11651 cc=18: partial, kept 10 dropped 1, 84.1s, net 8.293 Wh
+[100/100] ult_9173 cc=10: ok, kept 16 dropped 0, 21.3s, net 2.083 Wh
+=== Sat Dec 19 10:38:06 UTC 2026 2) EcoTG v4 (base = G4 suite) ===
+ecotg4-qwen-coder-32b-awq-raw rep0: 100 subjects, 100 to do
+
+idle power: GPU 40.1 W, CPU 98.4 W
+    round 1 [residual]: survivors 7->6, cov 12->12, kept=True, 59.4s, net 5.304 Wh
+    round 2 [residual]: survivors 6->6, cov 12->12, kept=False, 63.4s, net 5.788 Wh
+    round 3 [fresh]: survivors 6->5, cov 12->12, kept=True, 60.5s, net 5.495 Wh
+[1/100] ult_15200 cc=12: 3 rounds, kept 2, LLM net 16.586 Wh (+ base qwen-coder-32b-awq 4.758 Wh)
+    round 1 [residual]: survivors 10->10, cov 69->69, kept=False, 55.1s, net 5.025 Wh
+    round 2 [fresh]: survivors 10->10, cov 69->71, kept=True, 81.3s, net 7.591 Wh
+    round 3 [residual]: survivors 10->9, cov 71->87, kept=True, 57.5s, net 5.376 Wh
+[2/100] ult_16750 cc=22: 3 rounds, kept 2, LLM net 17.992 Wh (+ base qwen-coder-32b-awq 6.394 Wh)
+    round 1 [residual]: survivors 14->12, cov 25->25, kept=True, 42.2s, net 3.923 Wh
+    round 2 [residual]: survivors 12->12, cov 25->25, kept=False, 42.0s, net 3.909 Wh
+    round 3 [fresh]: survivors 12->12, cov 25->25, kept=False, 40.9s, net 3.809 Wh
+[3/100] ult_17758 cc=10: 3 rounds, kept 1, LLM net 11.640 Wh (+ base qwen-coder-32b-awq 3.654 Wh)
+    round 1 [residual]: survivors 12->12, cov 34->34, kept=False, 59.8s, net 5.548 Wh
+    round 2 [fresh]: survivors 12->7, cov 34->39, kept=True, 49.7s, net 4.588 Wh
+    round 3 [residual]: survivors 7->7, cov 39->39, kept=False, 59.5s, net 5.498 Wh
+[4/100] ult_4789 cc=11: 3 rounds, kept 1, LLM net 15.634 Wh (+ base qwen-coder-32b-awq 4.746 Wh)
+    round 1 [residual]: survivors 8->5, cov 20->22, kept=True, 64.5s, net 5.962 Wh
+    round 2 [residual]: survivors 5->4, cov 22->22, kept=True, 66.5s, net 6.189 Wh
+    round 3 [residual]: survivors 4->0, cov 22->22, kept=True, 18.7s, net 1.635 Wh
+[5/100] ult_14278 cc=13: 3 rounds, kept 3, LLM net 13.785 Wh (+ base qwen-coder-32b-awq 7.501 Wh)
+    round 1 [residual]: survivors 1->1, cov 40->40, kept=False, 49.9s, net 4.621 Wh
+    round 2 [fresh]: survivors 1->1, cov 40->43, kept=True, 90.1s, net 8.355 Wh
+    round 3 [residual]: survivors 1->1, cov 43->44, kept=True, 46.8s, net 4.316 Wh
+[6/100] ult_9379 cc=13: 3 rounds, kept 2, LLM net 17.292 Wh (+ base qwen-coder-32b-awq 4.260 Wh)
+    round 1 [residual]: survivors 6->6, cov 3->3, kept=False, 60.6s, net 5.676 Wh
+    round 2 [fresh]: survivors 6->6, cov 3->3, kept=False, 86.2s, net 8.057 Wh
+[7/100] ult_16187 cc=12: 2 rounds, kept 0, LLM net 13.734 Wh (+ base qwen-coder-32b-awq 8.205 Wh)
+    round 1 [residual]: survivors 9->9, cov 8->8, kept=False, 46.4s, net 4.260 Wh
+    round 2 [fresh]: survivors 9->9, cov 8->8, kept=False, 72.6s, net 6.770 Wh
+[8/100] ult_9099 cc=12: 2 rounds, kept 0, LLM net 11.029 Wh (+ base qwen-coder-32b-awq 6.840 Wh)
+<unknown>:4: SyntaxWarning: invalid escape sequence '\]'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\]'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\]'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\]'
+    round 1 [residual]: survivors 1->1, cov 11->11, kept=False, 18.4s, net 1.658 Wh
+<unknown>:4: SyntaxWarning: invalid escape sequence '\]'
+<unknown>:7: SyntaxWarning: invalid escape sequence '\]'
+<unknown>:19: SyntaxWarning: invalid escape sequence '\]'
+<unknown>:25: SyntaxWarning: invalid escape sequence '\]'
+<unknown>:37: SyntaxWarning: invalid escape sequence '\]'
+<unknown>:43: SyntaxWarning: invalid escape sequence '\]'
+<unknown>:55: SyntaxWarning: invalid escape sequence '\]'
+<unknown>:79: SyntaxWarning: invalid escape sequence '\]'
+<unknown>:91: SyntaxWarning: invalid escape sequence '\]'
+    round 2 [fresh]: survivors 1->1, cov 11->11, kept=False, 75.8s, net 7.076 Wh
+<unknown>:4: SyntaxWarning: invalid escape sequence '\]'
+[9/100] ult_14692 cc=10: 2 rounds, kept 0, LLM net 8.734 Wh (+ base qwen-coder-32b-awq 5.263 Wh)
+    round 1 [residual]: survivors 6->6, cov 32->32, kept=False, 51.5s, net 4.751 Wh
+    round 2 [fresh]: survivors 6->6, cov 32->32, kept=False, 93.1s, net 8.670 Wh
+[10/100] ult_11583 cc=14: 2 rounds, kept 0, LLM net 13.421 Wh (+ base qwen-coder-32b-awq 8.537 Wh)
+    round 1 [residual]: survivors 0->0, cov 87->87, kept=False, 1.1s, net 0.043 Wh
+[11/100] ult_8341 cc=27: 1 rounds, kept 0, LLM net 0.043 Wh (+ base qwen-coder-32b-awq 1.795 Wh)
+    round 1 [residual]: survivors 3->0, cov 31->37, kept=True, 45.6s, net 4.221 Wh
+    round 2 [residual]: survivors 0->0, cov 37->39, kept=True, 57.4s, net 5.345 Wh
+    round 3 [residual]: survivors 0->0, cov 39->39, kept=False, 1.1s, net 0.043 Wh
+[12/100] ult_14368 cc=10: 3 rounds, kept 2, LLM net 9.610 Wh (+ base qwen-coder-32b-awq 4.340 Wh)
+    round 1 [residual]: survivors 2->1, cov 20->20, kept=True, 32.8s, net 2.985 Wh
+    round 2 [residual]: survivors 1->1, cov 20->20, kept=False, 21.5s, net 1.930 Wh
+    round 3 [fresh]: survivors 1->1, cov 20->20, kept=False, 21.5s, net 1.913 Wh
+[13/100] ult_3200 cc=17: 3 rounds, kept 1, LLM net 6.827 Wh (+ base qwen-coder-32b-awq 1.871 Wh)
+    round 1 [residual]: survivors 0->0, cov 107->107, kept=False, 0.8s, net 0.035 Wh
+[14/100] ult_1394 cc=16: 1 rounds, kept 0, LLM net 0.035 Wh (+ base qwen-coder-32b-awq 1.192 Wh)
+    round 1 [residual]: survivors 5->5, cov 43->43, kept=False, 66.6s, net 6.197 Wh
+    round 2 [fresh]: survivors 5->5, cov 43->43, kept=False, 72.0s, net 6.733 Wh
+[15/100] ult_13636 cc=16: 2 rounds, kept 0, LLM net 12.930 Wh (+ base qwen-coder-32b-awq 5.206 Wh)
+    round 1 [residual]: survivors 16->10, cov 52->64, kept=True, 41.2s, net 3.824 Wh
+    round 2 [residual]: survivors 10->9, cov 64->64, kept=True, 61.1s, net 5.669 Wh
+    round 3 [residual]: survivors 9->9, cov 64->64, kept=False, 58.0s, net 5.374 Wh
+[16/100] ult_13971 cc=12: 3 rounds, kept 2, LLM net 14.867 Wh (+ base qwen-coder-32b-awq 10.221 Wh)
+    round 1 [residual]: survivors 1->1, cov 24->24, kept=False, 42.0s, net 3.867 Wh
+    round 2 [fresh]: survivors 1->1, cov 24->24, kept=False, 103.0s, net 9.632 Wh
+[17/100] ult_7085 cc=15: 2 rounds, kept 0, LLM net 13.500 Wh (+ base qwen-coder-32b-awq 5.330 Wh)
+    round 1 [residual]: survivors 0->0, cov 46->46, kept=False, 0.8s, net 0.035 Wh
+[18/100] ult_10255 cc=10: 1 rounds, kept 0, LLM net 0.035 Wh (+ base qwen-coder-32b-awq 1.226 Wh)
+    round 1 [residual]: survivors 8->3, cov 64->76, kept=True, 52.0s, net 4.812 Wh
+    round 2 [residual]: survivors 3->2, cov 76->77, kept=True, 56.6s, net 5.251 Wh
+    round 3 [residual]: survivors 2->2, cov 77->77, kept=False, 55.8s, net 5.170 Wh
+[19/100] ult_5705 cc=26: 3 rounds, kept 2, LLM net 15.232 Wh (+ base qwen-coder-32b-awq 6.357 Wh)
+    round 1 [residual]: survivors 16->16, cov 45->65, kept=True, 42.0s, net 3.860 Wh
+    round 2 [residual]: survivors 16->16, cov 65->65, kept=False, 50.7s, net 4.701 Wh
+    round 3 [fresh]: survivors 16->12, cov 65->67, kept=True, 61.6s, net 5.710 Wh
+[20/100] ult_1887 cc=20: 3 rounds, kept 2, LLM net 14.271 Wh (+ base qwen-coder-32b-awq 6.932 Wh)
+    round 1 [residual]: survivors 12->12, cov 12->12, kept=False, 47.3s, net 4.451 Wh
+    round 2 [fresh]: survivors 12->11, cov 12->12, kept=True, 40.9s, net 3.796 Wh
+    round 3 [residual]: survivors 11->11, cov 12->12, kept=False, 69.3s, net 6.593 Wh
+[21/100] ult_4264 cc=17: 3 rounds, kept 1, LLM net 14.841 Wh (+ base qwen-coder-32b-awq 3.708 Wh)
+    round 1 [residual]: survivors 20->20, cov 0->0, kept=False, 72.7s, net 6.974 Wh
+    round 2 [fresh]: survivors 20->20, cov 0->0, kept=False, 78.2s, net 7.489 Wh
+[22/100] ult_15922 cc=11: 2 rounds, kept 0, LLM net 14.464 Wh (+ base qwen-coder-32b-awq 0.970 Wh)
+    round 1 [residual]: survivors 11->11, cov 53->68, kept=True, 22.3s, net 2.071 Wh
+    round 2 [residual]: survivors 11->11, cov 68->72, kept=True, 34.2s, net 3.141 Wh
+    round 3 [residual]: survivors 11->11, cov 72->72, kept=False, 31.1s, net 2.816 Wh
+[23/100] ult_11819 cc=22: 3 rounds, kept 2, LLM net 8.029 Wh (+ base qwen-coder-32b-awq 7.497 Wh)
+    round 1 [residual]: survivors 3->1, cov 71->74, kept=True, 35.5s, net 3.306 Wh
+    round 2 [residual]: survivors 1->1, cov 74->74, kept=False, 30.5s, net 2.780 Wh
+    round 3 [fresh]: survivors 1->1, cov 74->74, kept=False, 70.1s, net 6.551 Wh
+[24/100] ult_9914 cc=16: 3 rounds, kept 1, LLM net 12.637 Wh (+ base qwen-coder-32b-awq 6.749 Wh)
+    round 1 [residual]: survivors 0->0, cov 34->34, kept=False, 1.1s, net 0.057 Wh
+[25/100] ult_17145 cc=13: 1 rounds, kept 0, LLM net 0.057 Wh (+ base qwen-coder-32b-awq 7.700 Wh)
+    round 1 [residual]: survivors 11->8, cov 30->32, kept=True, 58.2s, net 5.401 Wh
+    round 2 [residual]: survivors 8->6, cov 32->32, kept=True, 69.6s, net 6.487 Wh
+    round 3 [residual]: survivors 6->6, cov 32->32, kept=False, 61.4s, net 5.704 Wh
+[26/100] ult_5250 cc=11: 3 rounds, kept 2, LLM net 17.592 Wh (+ base qwen-coder-32b-awq 6.052 Wh)
+    round 1 [residual]: survivors 0->0, cov 31->31, kept=False, 1.1s, net 0.051 Wh
+[27/100] ult_3031 cc=12: 1 rounds, kept 0, LLM net 0.051 Wh (+ base qwen-coder-32b-awq 5.863 Wh)
+    round 1 [residual]: survivors 6->4, cov 46->48, kept=True, 43.0s, net 3.967 Wh
+    round 2 [residual]: survivors 4->3, cov 48->48, kept=True, 43.0s, net 3.973 Wh
+    round 3 [residual]: survivors 3->3, cov 48->48, kept=False, 48.1s, net 4.465 Wh
+[28/100] ult_17202 cc=16: 3 rounds, kept 2, LLM net 12.405 Wh (+ base qwen-coder-32b-awq 4.543 Wh)
+    round 1 [residual]: survivors 0->0, cov 47->47, kept=False, 9.6s, net 0.792 Wh
+    round 2 [fresh]: survivors 0->0, cov 47->47, kept=False, 46.6s, net 4.280 Wh
+[29/100] ult_7037 cc=15: 2 rounds, kept 0, LLM net 5.072 Wh (+ base qwen-coder-32b-awq 4.400 Wh)
+    round 1 [residual]: survivors 0->0, cov 40->40, kept=False, 0.8s, net 0.039 Wh
+[30/100] ult_13156 cc=14: 1 rounds, kept 0, LLM net 0.039 Wh (+ base qwen-coder-32b-awq 1.182 Wh)
+    round 1 [residual]: survivors 19->16, cov 6->50, kept=True, 55.4s, net 5.130 Wh
+    round 2 [residual]: survivors 16->15, cov 50->50, kept=True, 59.2s, net 5.541 Wh
+    round 3 [residual]: survivors 15->14, cov 50->50, kept=True, 59.6s, net 5.557 Wh
+[31/100] ult_8483 cc=21: 3 rounds, kept 3, LLM net 16.228 Wh (+ base qwen-coder-32b-awq 5.026 Wh)
+    round 1 [residual]: survivors 7->1, cov 37->37, kept=True, 71.0s, net 6.637 Wh
+    round 2 [residual]: survivors 1->1, cov 37->37, kept=False, 49.4s, net 4.590 Wh
+    round 3 [fresh]: survivors 1->1, cov 37->37, kept=False, 91.6s, net 8.585 Wh
+[32/100] ult_808 cc=11: 3 rounds, kept 1, LLM net 19.812 Wh (+ base qwen-coder-32b-awq 8.346 Wh)
+    round 1 [residual]: survivors 4->4, cov 57->57, kept=False, 38.1s, net 3.496 Wh
+    round 2 [fresh]: survivors 4->3, cov 57->57, kept=True, 84.5s, net 7.893 Wh
+    round 3 [residual]: survivors 3->3, cov 57->57, kept=False, 35.4s, net 3.243 Wh
+[33/100] ult_7119 cc=12: 3 rounds, kept 1, LLM net 14.632 Wh (+ base qwen-coder-32b-awq 10.473 Wh)
+    round 1 [residual]: survivors 6->6, cov 45->49, kept=True, 38.9s, net 3.569 Wh
+    round 2 [residual]: survivors 6->3, cov 49->66, kept=True, 49.2s, net 4.544 Wh
+    round 3 [residual]: survivors 3->3, cov 66->66, kept=False, 43.5s, net 4.044 Wh
+[34/100] ult_11898 cc=25: 3 rounds, kept 2, LLM net 12.157 Wh (+ base qwen-coder-32b-awq 8.105 Wh)
+    round 1 [residual]: survivors 7->4, cov 53->53, kept=True, 44.3s, net 4.111 Wh
+    round 2 [residual]: survivors 4->4, cov 53->53, kept=False, 51.8s, net 4.794 Wh
+    round 3 [fresh]: survivors 4->4, cov 53->53, kept=False, 44.5s, net 4.099 Wh
+[35/100] ult_11742 cc=28: 3 rounds, kept 1, LLM net 13.003 Wh (+ base qwen-coder-32b-awq 1.337 Wh)
+    round 1 [residual]: survivors 10->10, cov 48->48, kept=False, 56.4s, net 5.270 Wh
+    round 2 [fresh]: survivors 10->10, cov 48->48, kept=False, 51.5s, net 4.723 Wh
+[36/100] ult_681 cc=13: 2 rounds, kept 0, LLM net 9.993 Wh (+ base qwen-coder-32b-awq 3.008 Wh)
+    round 1 [residual]: survivors 20->20, cov 0->0, kept=False, 54.8s, net 5.181 Wh
+    round 2 [fresh]: survivors 20->20, cov 0->0, kept=False, 89.8s, net 8.489 Wh
+[37/100] ult_6970 cc=19: 2 rounds, kept 0, LLM net 13.670 Wh (+ base qwen-coder-32b-awq 9.540 Wh)
+    round 1 [residual]: survivors 15->6, cov 34->44, kept=True, 65.2s, net 6.056 Wh
+    round 2 [residual]: survivors 6->6, cov 44->44, kept=False, 53.8s, net 5.010 Wh
+    round 3 [fresh]: survivors 6->6, cov 44->47, kept=True, 92.7s, net 8.633 Wh
+[38/100] ult_13532 cc=18: 3 rounds, kept 2, LLM net 19.699 Wh (+ base qwen-coder-32b-awq 6.522 Wh)
+    round 1 [residual]: survivors 13->13, cov 33->33, kept=False, 67.0s, net 6.218 Wh
+    round 2 [fresh]: survivors 13->13, cov 33->33, kept=False, 76.9s, net 7.163 Wh
+[39/100] ult_15325 cc=10: 2 rounds, kept 0, LLM net 13.382 Wh (+ base qwen-coder-32b-awq 6.438 Wh)
+    round 1 [residual]: survivors 0->0, cov 34->34, kept=False, 1.1s, net 0.045 Wh
+[40/100] ult_8936 cc=12: 1 rounds, kept 0, LLM net 0.045 Wh (+ base qwen-coder-32b-awq 7.542 Wh)
+    round 1 [residual]: survivors 6->6, cov 52->52, kept=False, 51.0s, net 4.687 Wh
+    round 2 [fresh]: survivors 6->6, cov 52->52, kept=False, 72.2s, net 6.678 Wh
+[41/100] ult_15624 cc=14: 2 rounds, kept 0, LLM net 11.365 Wh (+ base qwen-coder-32b-awq 9.287 Wh)
+    round 1 [residual]: survivors 12->12, cov 42->42, kept=False, 64.9s, net 6.095 Wh
+    round 2 [fresh]: survivors 12->10, cov 42->42, kept=True, 40.9s, net 3.763 Wh
+    round 3 [residual]: survivors 10->6, cov 42->42, kept=True, 68.8s, net 6.400 Wh
+[42/100] ult_11469 cc=11: 3 rounds, kept 2, LLM net 16.258 Wh (+ base qwen-coder-32b-awq 3.917 Wh)
+    round 1 [residual]: survivors 0->0, cov 47->47, kept=False, 0.8s, net 0.036 Wh
+[43/100] ult_8733 cc=13: 1 rounds, kept 0, LLM net 0.036 Wh (+ base qwen-coder-32b-awq 3.316 Wh)
+    round 1 [residual]: survivors 20->20, cov 0->0, kept=False, 0.3s, net 0.004 Wh
+[44/100] ult_12867 cc=36: 1 rounds, kept 0, LLM net 0.004 Wh (+ base qwen-coder-32b-awq 0.010 Wh)
+    round 1 [residual]: survivors 17->11, cov 14->25, kept=True, 61.6s, net 5.691 Wh
+    round 2 [residual]: survivors 11->10, cov 25->25, kept=True, 64.3s, net 5.960 Wh
+    round 3 [residual]: survivors 10->8, cov 25->30, kept=True, 52.8s, net 4.893 Wh
+[45/100] ult_11532 cc=11: 3 rounds, kept 3, LLM net 16.544 Wh (+ base qwen-coder-32b-awq 5.548 Wh)
+    round 1 [residual]: survivors 10->10, cov 28->28, kept=False, 65.0s, net 6.007 Wh
+    round 2 [fresh]: survivors 10->10, cov 28->28, kept=False, 40.9s, net 3.762 Wh
+[46/100] ult_9012 cc=10: 2 rounds, kept 0, LLM net 9.769 Wh (+ base qwen-coder-32b-awq 11.177 Wh)
+    round 1 [residual]: survivors 0->0, cov 19->19, kept=False, 0.8s, net 0.035 Wh
+[47/100] ult_15450 cc=11: 1 rounds, kept 0, LLM net 0.035 Wh (+ base qwen-coder-32b-awq 2.176 Wh)
+    round 1 [residual]: survivors 13->13, cov 48->48, kept=False, 59.9s, net 5.553 Wh
+    round 2 [fresh]: survivors 13->13, cov 48->48, kept=False, 107.0s, net 10.060 Wh
+[48/100] ult_10589 cc=17: 2 rounds, kept 0, LLM net 15.613 Wh (+ base qwen-coder-32b-awq 9.778 Wh)
+    round 1 [residual]: survivors 16->16, cov 18->18, kept=False, 127.8s, net 6.500 Wh
+    round 2 [fresh]: survivors 16->16, cov 18->18, kept=False, 129.4s, net 6.871 Wh
+[49/100] ult_10435 cc=13: 2 rounds, kept 0, LLM net 13.372 Wh (+ base qwen-coder-32b-awq 4.589 Wh)
+    round 1 [residual]: survivors 10->10, cov 32->32, kept=False, 58.3s, net 6.026 Wh
+    round 2 [fresh]: survivors 10->10, cov 32->32, kept=False, 80.9s, net 7.577 Wh
+[50/100] ult_2943 cc=16: 2 rounds, kept 0, LLM net 13.603 Wh (+ base qwen-coder-32b-awq 6.293 Wh)
+    round 1 [residual]: survivors 1->1, cov 2->2, kept=False, 36.3s, net 3.310 Wh
+    round 2 [fresh]: survivors 1->1, cov 2->2, kept=False, 47.9s, net 4.417 Wh
+[51/100] ult_2437 cc=11: 2 rounds, kept 0, LLM net 7.727 Wh (+ base qwen-coder-32b-awq 3.922 Wh)
+    round 1 [residual]: survivors 1->0, cov 26->26, kept=True, 45.8s, net 4.229 Wh
+    round 2 [residual]: survivors 0->0, cov 26->26, kept=False, 1.1s, net 0.040 Wh
+[52/100] ult_3347 cc=16: 2 rounds, kept 1, LLM net 4.269 Wh (+ base qwen-coder-32b-awq 3.838 Wh)
+    round 1 [residual]: survivors 9->9, cov 30->30, kept=False, 62.2s, net 5.688 Wh
+    round 2 [fresh]: survivors 9->9, cov 30->30, kept=False, 65.5s, net 6.064 Wh
+[53/100] ult_9289 cc=15: 2 rounds, kept 0, LLM net 11.751 Wh (+ base qwen-coder-32b-awq 5.090 Wh)
+    round 1 [residual]: survivors 10->7, cov 19->19, kept=True, 40.7s, net 3.728 Wh
+    round 2 [residual]: survivors 7->6, cov 19->19, kept=True, 71.9s, net 6.669 Wh
+    round 3 [residual]: survivors 6->6, cov 19->19, kept=False, 45.9s, net 4.225 Wh
+[54/100] ult_5771 cc=19: 3 rounds, kept 2, LLM net 14.622 Wh (+ base qwen-coder-32b-awq 7.096 Wh)
+    round 1 [residual]: survivors 7->4, cov 15->15, kept=True, 40.7s, net 3.727 Wh
+    round 2 [residual]: survivors 4->4, cov 15->15, kept=False, 22.3s, net 1.977 Wh
+    round 3 [fresh]: survivors 4->3, cov 15->15, kept=True, 42.8s, net 3.914 Wh
+[55/100] ult_11083 cc=10: 3 rounds, kept 2, LLM net 9.618 Wh (+ base qwen-coder-32b-awq 1.082 Wh)
+    round 1 [residual]: survivors 4->4, cov 33->33, kept=False, 45.0s, net 4.166 Wh
+    round 2 [fresh]: survivors 4->1, cov 33->33, kept=True, 55.9s, net 5.173 Wh
+    round 3 [residual]: survivors 1->1, cov 33->33, kept=False, 50.3s, net 4.653 Wh
+[56/100] ult_3138 cc=11: 3 rounds, kept 1, LLM net 13.992 Wh (+ base qwen-coder-32b-awq 6.695 Wh)
+    round 1 [residual]: survivors 19->16, cov 5->25, kept=True, 60.0s, net 5.590 Wh
+    round 2 [residual]: survivors 16->16, cov 25->25, kept=False, 67.8s, net 6.299 Wh
+    round 3 [fresh]: survivors 16->16, cov 25->25, kept=False, 80.7s, net 7.540 Wh
+[57/100] ult_10140 cc=10: 3 rounds, kept 1, LLM net 19.429 Wh (+ base qwen-coder-32b-awq 8.263 Wh)
+    round 1 [residual]: survivors 14->9, cov 62->62, kept=True, 66.1s, net 6.124 Wh
+    round 2 [residual]: survivors 9->9, cov 62->62, kept=False, 66.0s, net 6.098 Wh
+    round 3 [fresh]: survivors 9->9, cov 62->62, kept=False, 29.7s, net 2.706 Wh
+[58/100] ult_16093 cc=12: 3 rounds, kept 1, LLM net 14.928 Wh (+ base qwen-coder-32b-awq 2.728 Wh)
+    round 1 [residual]: survivors 11->2, cov 14->14, kept=True, 39.9s, net 3.664 Wh
+    round 2 [residual]: survivors 2->2, cov 14->14, kept=False, 26.2s, net 2.364 Wh
+    round 3 [fresh]: survivors 2->2, cov 14->14, kept=False, 34.2s, net 3.100 Wh
+[59/100] ult_16294 cc=10: 3 rounds, kept 1, LLM net 9.128 Wh (+ base qwen-coder-32b-awq 5.349 Wh)
+    round 1 [residual]: survivors 0->0, cov 36->36, kept=False, 1.1s, net 0.040 Wh
+[60/100] ult_15714 cc=11: 1 rounds, kept 0, LLM net 0.040 Wh (+ base qwen-coder-32b-awq 1.278 Wh)
+    round 1 [residual]: survivors 5->5, cov 35->36, kept=True, 47.9s, net 4.417 Wh
+    round 2 [residual]: survivors 5->5, cov 36->36, kept=False, 32.8s, net 3.003 Wh
+    round 3 [fresh]: survivors 5->5, cov 36->36, kept=False, 35.5s, net 3.242 Wh
+[61/100] ult_10253 cc=14: 3 rounds, kept 1, LLM net 10.662 Wh (+ base qwen-coder-32b-awq 2.007 Wh)
+    round 1 [residual]: survivors 15->13, cov 31->38, kept=True, 31.6s, net 2.883 Wh
+    round 2 [residual]: survivors 13->11, cov 38->48, kept=True, 68.6s, net 6.427 Wh
+    round 3 [residual]: survivors 11->10, cov 48->48, kept=True, 50.2s, net 4.644 Wh
+[62/100] ult_6879 cc=17: 3 rounds, kept 3, LLM net 13.954 Wh (+ base qwen-coder-32b-awq 3.566 Wh)
+    round 1 [residual]: survivors 18->7, cov 15->47, kept=True, 47.9s, net 4.439 Wh
+    round 2 [residual]: survivors 7->6, cov 47->48, kept=True, 67.6s, net 6.289 Wh
+    round 3 [residual]: survivors 6->4, cov 48->50, kept=True, 49.7s, net 4.606 Wh
+[63/100] ult_7284 cc=12: 3 rounds, kept 3, LLM net 15.334 Wh (+ base qwen-coder-32b-awq 4.833 Wh)
+    round 1 [residual]: survivors 18->18, cov 31->31, kept=False, 53.3s, net 4.954 Wh
+    round 2 [fresh]: survivors 18->18, cov 31->31, kept=False, 87.2s, net 8.215 Wh
+[64/100] ult_9055 cc=32: 2 rounds, kept 0, LLM net 13.169 Wh (+ base qwen-coder-32b-awq 9.266 Wh)
+    round 1 [residual]: survivors 7->7, cov 34->34, kept=False, 51.0s, net 4.788 Wh
+    round 2 [fresh]: survivors 7->7, cov 34->34, kept=False, 64.5s, net 5.955 Wh
+[65/100] ult_18090 cc=14: 2 rounds, kept 0, LLM net 10.742 Wh (+ base qwen-coder-32b-awq 6.183 Wh)
+    round 1 [residual]: survivors 9->5, cov 28->29, kept=True, 55.9s, net 5.157 Wh
+    round 2 [residual]: survivors 5->4, cov 29->29, kept=True, 39.1s, net 3.562 Wh
+    round 3 [residual]: survivors 4->2, cov 29->29, kept=True, 41.0s, net 3.733 Wh
+[66/100] ult_10 cc=12: 3 rounds, kept 3, LLM net 12.452 Wh (+ base qwen-coder-32b-awq 7.050 Wh)
+    round 1 [residual]: survivors 5->3, cov 32->32, kept=True, 66.5s, net 6.171 Wh
+    round 2 [residual]: survivors 3->3, cov 32->32, kept=False, 40.6s, net 3.738 Wh
+    round 3 [fresh]: survivors 3->3, cov 32->32, kept=False, 79.4s, net 7.333 Wh
+[67/100] ult_2920 cc=11: 3 rounds, kept 1, LLM net 17.243 Wh (+ base qwen-coder-32b-awq 6.977 Wh)
+    round 1 [residual]: survivors 16->16, cov 38->38, kept=False, 55.8s, net 5.154 Wh
+    round 2 [fresh]: survivors 16->16, cov 38->38, kept=False, 65.4s, net 6.002 Wh
+[68/100] ult_15344 cc=13: 2 rounds, kept 0, LLM net 11.155 Wh (+ base qwen-coder-32b-awq 4.948 Wh)
+    round 1 [residual]: survivors 15->15, cov 16->16, kept=False, 26.2s, net 2.383 Wh
+    round 2 [fresh]: survivors 15->4, cov 16->38, kept=True, 61.3s, net 5.619 Wh
+    round 3 [residual]: survivors 4->2, cov 38->43, kept=True, 53.8s, net 4.936 Wh
+[69/100] ult_1546 cc=11: 3 rounds, kept 2, LLM net 12.938 Wh (+ base qwen-coder-32b-awq 3.595 Wh)
+    round 1 [residual]: survivors 10->9, cov 41->47, kept=True, 53.1s, net 4.884 Wh
+    round 2 [residual]: survivors 9->2, cov 47->47, kept=True, 34.8s, net 3.156 Wh
+    round 3 [residual]: survivors 2->1, cov 47->47, kept=True, 22.3s, net 1.973 Wh
+[70/100] ult_1372 cc=19: 3 rounds, kept 3, LLM net 10.013 Wh (+ base qwen-coder-32b-awq 5.587 Wh)
+    round 1 [residual]: survivors 10->7, cov 55->62, kept=True, 114.6s, net 5.479 Wh
+    round 2 [residual]: survivors 7->6, cov 62->65, kept=True, 105.5s, net 4.590 Wh
+    round 3 [residual]: survivors 6->6, cov 65->65, kept=False, 106.3s, net 4.573 Wh
+[71/100] ult_8497 cc=20: 3 rounds, kept 2, LLM net 14.642 Wh (+ base qwen-coder-32b-awq 4.849 Wh)
+    round 1 [residual]: survivors 0->0, cov 3->3, kept=False, 0.8s, net 0.004 Wh
+[72/100] ult_16941 cc=13: 1 rounds, kept 0, LLM net 0.004 Wh (+ base qwen-coder-32b-awq 2.091 Wh)
+    round 1 [residual]: survivors 10->10, cov 46->46, kept=False, 57.5s, net 5.292 Wh
+    round 2 [fresh]: survivors 10->5, cov 46->46, kept=True, 73.9s, net 6.845 Wh
+    round 3 [residual]: survivors 5->5, cov 46->46, kept=False, 29.0s, net 2.654 Wh
+[73/100] ult_16702 cc=34: 3 rounds, kept 1, LLM net 14.791 Wh (+ base qwen-coder-32b-awq 4.144 Wh)
+    round 1 [residual]: survivors 7->6, cov 25->31, kept=True, 63.7s, net 5.891 Wh
+    round 2 [residual]: survivors 6->1, cov 31->31, kept=True, 67.0s, net 6.220 Wh
+    round 3 [residual]: survivors 1->1, cov 31->31, kept=False, 32.3s, net 2.954 Wh
+[74/100] ult_13096 cc=14: 3 rounds, kept 2, LLM net 15.065 Wh (+ base qwen-coder-32b-awq 6.690 Wh)
+    round 1 [residual]: survivors 19->19, cov 15->16, kept=True, 56.6s, net 5.174 Wh
+    round 2 [residual]: survivors 19->19, cov 16->16, kept=False, 55.5s, net 5.127 Wh
+    round 3 [fresh]: survivors 19->19, cov 16->16, kept=False, 93.0s, net 8.653 Wh
+[75/100] ult_17782 cc=19: 3 rounds, kept 1, LLM net 18.954 Wh (+ base qwen-coder-32b-awq 11.133 Wh)
+    round 1 [residual]: survivors 0->0, cov 17->17, kept=False, 0.8s, net 0.034 Wh
+[76/100] ult_2200 cc=12: 1 rounds, kept 0, LLM net 0.034 Wh (+ base qwen-coder-32b-awq 2.161 Wh)
+    round 1 [residual]: survivors 0->0, cov 51->51, kept=False, 1.1s, net 0.028 Wh
+[77/100] ult_13762 cc=10: 1 rounds, kept 0, LLM net 0.028 Wh (+ base qwen-coder-32b-awq 4.410 Wh)
+    round 1 [residual]: survivors 0->0, cov 43->43, kept=False, 0.8s, net 0.011 Wh
+[78/100] ult_14399 cc=12: 1 rounds, kept 0, LLM net 0.011 Wh (+ base qwen-coder-32b-awq 0.881 Wh)
+    round 1 [residual]: survivors 9->9, cov 34->34, kept=False, 40.1s, net 3.639 Wh
+    round 2 [fresh]: survivors 9->9, cov 34->34, kept=False, 82.0s, net 7.446 Wh
+[79/100] ult_13716 cc=11: 2 rounds, kept 0, LLM net 11.084 Wh (+ base qwen-coder-32b-awq 5.910 Wh)
+    round 1 [residual]: survivors 18->16, cov 20->45, kept=True, 51.3s, net 4.665 Wh
+    round 2 [residual]: survivors 16->15, cov 45->45, kept=True, 49.7s, net 4.580 Wh
+    round 3 [residual]: survivors 15->15, cov 45->45, kept=False, 39.4s, net 3.600 Wh
+[80/100] ult_3373 cc=13: 3 rounds, kept 2, LLM net 12.845 Wh (+ base qwen-coder-32b-awq 4.086 Wh)
+    round 1 [residual]: survivors 19->19, cov 9->9, kept=False, 66.5s, net 6.139 Wh
+    round 2 [fresh]: survivors 19->17, cov 9->23, kept=True, 45.9s, net 4.189 Wh
+    round 3 [residual]: survivors 17->17, cov 23->23, kept=False, 50.9s, net 4.750 Wh
+[81/100] ult_17696 cc=10: 3 rounds, kept 1, LLM net 15.078 Wh (+ base qwen-coder-32b-awq 6.065 Wh)
+    round 1 [residual]: survivors 4->2, cov 37->37, kept=True, 32.0s, net 2.902 Wh
+    round 2 [residual]: survivors 2->2, cov 37->37, kept=False, 36.8s, net 3.367 Wh
+    round 3 [fresh]: survivors 2->2, cov 37->37, kept=False, 55.6s, net 5.130 Wh
+[82/100] ult_9779 cc=14: 3 rounds, kept 1, LLM net 11.398 Wh (+ base qwen-coder-32b-awq 4.836 Wh)
+    round 1 [residual]: survivors 15->15, cov 26->26, kept=False, 68.6s, net 6.362 Wh
+    round 2 [fresh]: survivors 15->2, cov 26->28, kept=True, 73.2s, net 6.770 Wh
+    round 3 [residual]: survivors 2->2, cov 28->28, kept=False, 15.6s, net 1.361 Wh
+[83/100] ult_10159 cc=10: 3 rounds, kept 1, LLM net 14.493 Wh (+ base qwen-coder-32b-awq 3.681 Wh)
+    round 1 [residual]: survivors 0->0, cov 43->43, kept=False, 1.1s, net 0.043 Wh
+[84/100] ult_6474 cc=11: 1 rounds, kept 0, LLM net 0.043 Wh (+ base qwen-coder-32b-awq 3.067 Wh)
+    round 1 [residual]: survivors 8->8, cov 52->52, kept=False, 54.1s, net 5.034 Wh
+    round 2 [fresh]: survivors 8->8, cov 52->54, kept=True, 63.7s, net 5.863 Wh
+    round 3 [residual]: survivors 8->8, cov 54->54, kept=False, 56.4s, net 5.257 Wh
+[85/100] ult_16880 cc=12: 3 rounds, kept 1, LLM net 16.154 Wh (+ base qwen-coder-32b-awq 6.486 Wh)
+    round 1 [residual]: survivors 0->0, cov 16->16, kept=False, 0.6s, net 0.019 Wh
+[86/100] ult_14054 cc=16: 1 rounds, kept 0, LLM net 0.019 Wh (+ base qwen-coder-32b-awq 2.513 Wh)
+    round 1 [residual]: survivors 3->1, cov 30->30, kept=True, 59.8s, net 5.501 Wh
+    round 2 [residual]: survivors 1->1, cov 30->30, kept=False, 40.6s, net 3.744 Wh
+    round 3 [fresh]: survivors 1->1, cov 30->30, kept=False, 85.4s, net 7.992 Wh
+[87/100] ult_17838 cc=10: 3 rounds, kept 1, LLM net 17.236 Wh (+ base qwen-coder-32b-awq 7.076 Wh)
+    round 1 [residual]: survivors 0->0, cov 22->26, kept=True, 21.5s, net 1.934 Wh
+    round 2 [residual]: survivors 0->0, cov 26->26, kept=False, 1.1s, net 0.048 Wh
+[88/100] ult_10644 cc=11: 2 rounds, kept 1, LLM net 1.982 Wh (+ base qwen-coder-32b-awq 5.178 Wh)
+    round 1 [residual]: survivors 0->0, cov 26->26, kept=False, 1.1s, net 0.027 Wh
+[89/100] ult_10882 cc=10: 1 rounds, kept 0, LLM net 0.027 Wh (+ base qwen-coder-32b-awq 1.331 Wh)
+    round 1 [residual]: survivors 13->8, cov 22->27, kept=True, 72.7s, net 6.735 Wh
+    round 2 [residual]: survivors 8->8, cov 27->27, kept=False, 74.0s, net 6.899 Wh
+    round 3 [fresh]: survivors 8->8, cov 27->27, kept=False, 75.6s, net 7.058 Wh
+[90/100] ult_14835 cc=10: 3 rounds, kept 1, LLM net 20.692 Wh (+ base qwen-coder-32b-awq 11.716 Wh)
+    round 1 [residual]: survivors 14->12, cov 31->35, kept=True, 54.1s, net 5.026 Wh
+    round 2 [residual]: survivors 12->12, cov 35->35, kept=False, 61.6s, net 5.720 Wh
+    round 3 [fresh]: survivors 12->7, cov 35->47, kept=True, 74.5s, net 6.894 Wh
+[91/100] ult_12056 cc=25: 3 rounds, kept 2, LLM net 17.641 Wh (+ base qwen-coder-32b-awq 10.319 Wh)
+    round 1 [residual]: survivors 20->20, cov 0->1, kept=True, 74.7s, net 7.014 Wh
+    round 2 [residual]: survivors 20->20, cov 1->1, kept=False, 55.9s, net 5.245 Wh
+    round 3 [fresh]: survivors 20->20, cov 1->1, kept=False, 92.6s, net 8.675 Wh
+[92/100] ult_2584 cc=12: 3 rounds, kept 1, LLM net 20.934 Wh (+ base qwen-coder-32b-awq 8.879 Wh)
+    round 1 [residual]: survivors 10->9, cov 41->46, kept=True, 31.1s, net 2.853 Wh
+    round 2 [residual]: survivors 9->5, cov 46->48, kept=True, 16.4s, net 1.434 Wh
+    round 3 [residual]: survivors 5->5, cov 48->48, kept=False, 53.0s, net 4.907 Wh
+[93/100] ult_12331 cc=12: 3 rounds, kept 2, LLM net 9.194 Wh (+ base qwen-coder-32b-awq 3.744 Wh)
+    round 1 [residual]: survivors 0->0, cov 36->36, kept=False, 0.8s, net 0.042 Wh
+[94/100] ult_4148 cc=10: 1 rounds, kept 0, LLM net 0.042 Wh (+ base qwen-coder-32b-awq 1.500 Wh)
+    round 1 [residual]: survivors 11->5, cov 17->17, kept=True, 39.4s, net 3.611 Wh
+    round 2 [residual]: survivors 5->5, cov 17->17, kept=False, 67.5s, net 6.333 Wh
+    round 3 [fresh]: survivors 5->4, cov 17->17, kept=True, 51.5s, net 4.737 Wh
+[95/100] ult_17204 cc=12: 3 rounds, kept 2, LLM net 14.681 Wh (+ base qwen-coder-32b-awq 5.020 Wh)
+    round 1 [residual]: survivors 20->20, cov 14->14, kept=False, 66.0s, net 6.186 Wh
+    round 2 [fresh]: survivors 20->20, cov 14->14, kept=False, 65.2s, net 6.087 Wh
+[96/100] ult_7933 cc=12: 2 rounds, kept 0, LLM net 12.273 Wh (+ base qwen-coder-32b-awq 4.621 Wh)
+    round 1 [residual]: survivors 1->1, cov 44->44, kept=False, 28.2s, net 2.609 Wh
+    round 2 [fresh]: survivors 1->0, cov 44->48, kept=True, 74.3s, net 6.913 Wh
+    round 3 [residual]: survivors 0->0, cov 48->48, kept=False, 1.1s, net 0.040 Wh
+[97/100] ult_4435 cc=13: 3 rounds, kept 1, LLM net 9.561 Wh (+ base qwen-coder-32b-awq 3.202 Wh)
+    round 1 [residual]: survivors 10->8, cov 32->32, kept=True, 47.6s, net 4.428 Wh
+    round 2 [residual]: survivors 8->8, cov 32->32, kept=False, 65.3s, net 5.888 Wh
+    round 3 [fresh]: survivors 8->8, cov 32->32, kept=False, 90.8s, net 8.458 Wh
+[98/100] ult_11062 cc=10: 3 rounds, kept 1, LLM net 18.774 Wh (+ base qwen-coder-32b-awq 6.352 Wh)
+    round 1 [residual]: survivors 5->4, cov 66->66, kept=True, 60.0s, net 5.575 Wh
+    round 2 [residual]: survivors 4->1, cov 66->78, kept=True, 53.3s, net 4.940 Wh
+    round 3 [residual]: survivors 1->0, cov 78->78, kept=True, 58.5s, net 5.419 Wh
+[99/100] ult_11651 cc=18: 3 rounds, kept 3, LLM net 15.934 Wh (+ base qwen-coder-32b-awq 8.293 Wh)
+    round 1 [residual]: survivors 5->4, cov 30->30, kept=True, 47.1s, net 4.338 Wh
+    round 2 [residual]: survivors 4->4, cov 30->30, kept=False, 30.6s, net 2.788 Wh
+    round 3 [fresh]: survivors 4->4, cov 30->30, kept=False, 82.7s, net 7.711 Wh
+[100/100] ult_9173 cc=10: 3 rounds, kept 1, LLM net 14.837 Wh (+ base qwen-coder-32b-awq 2.083 Wh)
+=== Sat Dec 19 14:03:31 UTC 2026 3) G7 MutGen 32B ===
+mutgen-qwen-coder-32b-awq rep0: 100 subjects, 100 to do
+
+idle power: GPU 33.9 W, CPU 100.6 W
+[1/100] ult_15200 cc=12: partial, kept 3 dropped 11, feedback 0/1 kept, 97.6s, net 9.125 Wh
+[2/100] ult_16750 cc=22: ok, kept 8 dropped 0, feedback 1/2 kept, 177.7s, net 16.752 Wh
+[3/100] ult_17758 cc=10: ok, kept 17 dropped 0, feedback 2/2 kept, 142.5s, net 13.461 Wh
+[4/100] ult_4789 cc=11: partial, kept 3 dropped 4, feedback 1/2 kept, 143.6s, net 13.613 Wh
+[5/100] ult_14278 cc=13: partial, kept 7 dropped 2, feedback 2/3 kept, 274.5s, net 26.212 Wh
+[6/100] ult_9379 cc=13: ok, kept 10 dropped 0, feedback 0/1 kept, 103.5s, net 9.831 Wh
+[7/100] ult_16187 cc=12: partial, kept 4 dropped 5, feedback 0/1 kept, 139.7s, net 13.411 Wh
+[8/100] ult_9099 cc=12: partial, kept 1 dropped 9, feedback 0/1 kept, 121.3s, net 11.545 Wh
+<unknown>:4: SyntaxWarning: invalid escape sequence '\]'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\]'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\]'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\]'
+[9/100] ult_14692 cc=10: partial, kept 10 dropped 12, feedback 1/1 kept, 70.6s, net 6.671 Wh
+[10/100] ult_11583 cc=14: partial, kept 6 dropped 3, feedback 0/1 kept, 159.8s, net 15.258 Wh
+[11/100] ult_8341 cc=27: ok, kept 18 dropped 0, feedback 0/0 kept, 19.4s, net 1.824 Wh
+[12/100] ult_14368 cc=10: partial, kept 7 dropped 10, feedback 1/1 kept, 89.5s, net 8.476 Wh
+[13/100] ult_3200 cc=17: ok, kept 11 dropped 0, feedback 1/2 kept, 68.0s, net 6.461 Wh
+[14/100] ult_1394 cc=16: ok, kept 19 dropped 0, feedback 0/0 kept, 13.0s, net 1.226 Wh
+[15/100] ult_13636 cc=16: partial, kept 8 dropped 2, feedback 0/1 kept, 92.4s, net 8.815 Wh
+[16/100] ult_13971 cc=12: partial, kept 2 dropped 10, feedback 1/2 kept, 207.0s, net 19.649 Wh
+[17/100] ult_7085 cc=15: partial, kept 3 dropped 6, feedback 1/1 kept, 106.4s, net 10.030 Wh
+[18/100] ult_10255 cc=10: ok, kept 10 dropped 0, feedback 0/0 kept, 13.3s, net 1.242 Wh
+[19/100] ult_5705 cc=26: partial, kept 8 dropped 2, feedback 3/3 kept, 230.2s, net 21.865 Wh
+[20/100] ult_1887 cc=20: partial, kept 5 dropped 8, feedback 2/3 kept, 190.0s, net 19.511 Wh
+[21/100] ult_4264 cc=17: ok, kept 10 dropped 0, feedback 1/2 kept, 167.6s, net 16.032 Wh
+[22/100] ult_15922 cc=11: none_pass, kept 0 dropped 1, feedback 0/1 kept, 76.5s, net 7.307 Wh
+[23/100] ult_11819 cc=22: partial, kept 16 dropped 5, feedback 0/1 kept, 119.2s, net 11.439 Wh
+[24/100] ult_9914 cc=16: ok, kept 9 dropped 0, feedback 0/1 kept, 106.9s, net 10.237 Wh
+[25/100] ult_17145 cc=13: ok, kept 13 dropped 0, feedback 0/0 kept, 78.8s, net 7.571 Wh
+[26/100] ult_5250 cc=11: partial, kept 2 dropped 10, feedback 1/2 kept, 174.9s, net 16.688 Wh
+[27/100] ult_3031 cc=12: partial, kept 10 dropped 2, feedback 0/0 kept, 59.0s, net 5.616 Wh
+[28/100] ult_17202 cc=16: partial, kept 9 dropped 1, feedback 1/2 kept, 113.1s, net 10.814 Wh
+[29/100] ult_7037 cc=15: ok, kept 11 dropped 0, feedback 0/0 kept, 45.2s, net 4.315 Wh
+[30/100] ult_13156 cc=14: ok, kept 14 dropped 0, feedback 0/0 kept, 12.7s, net 1.216 Wh
+[31/100] ult_8483 cc=21: partial, kept 4 dropped 4, feedback 1/2 kept, 166.1s, net 15.847 Wh
+[32/100] ult_808 cc=11: partial, kept 6 dropped 4, feedback 0/1 kept, 157.3s, net 15.035 Wh
+[33/100] ult_7119 cc=12: partial, kept 19 dropped 3, feedback 0/1 kept, 144.3s, net 13.621 Wh
+[34/100] ult_11898 cc=25: partial, kept 8 dropped 1, feedback 1/2 kept, 187.8s, net 17.837 Wh
+[35/100] ult_11742 cc=28: ok, kept 12 dropped 0, feedback 1/2 kept, 70.1s, net 6.619 Wh
+[36/100] ult_681 cc=13: ok, kept 11 dropped 0, feedback 0/1 kept, 70.4s, net 6.655 Wh
+[37/100] ult_6970 cc=19: none_pass, kept 0 dropped 37, feedback 0/1 kept, 155.0s, net 14.875 Wh
+[38/100] ult_13532 cc=18: partial, kept 8 dropped 3, feedback 2/3 kept, 172.8s, net 16.551 Wh
+[39/100] ult_15325 cc=10: partial, kept 6 dropped 19, feedback 1/2 kept, 165.2s, net 15.745 Wh
+[40/100] ult_8936 cc=12: partial, kept 2 dropped 1, feedback 0/0 kept, 76.6s, net 7.300 Wh
+[41/100] ult_15624 cc=14: partial, kept 7 dropped 5, feedback 0/1 kept, 143.2s, net 13.618 Wh
+[42/100] ult_11469 cc=11: ok, kept 18 dropped 0, feedback 0/1 kept, 104.3s, net 9.938 Wh
+[43/100] ult_8733 cc=13: partial, kept 12 dropped 1, feedback 0/0 kept, 34.1s, net 3.248 Wh
+[44/100] ult_12867 cc=36: no_output, kept 0 dropped 0, feedback 0/1 kept, 0.6s, net 0.031 Wh
+[45/100] ult_11532 cc=11: partial, kept 5 dropped 6, feedback 2/3 kept, 254.7s, net 24.216 Wh
+[46/100] ult_9012 cc=10: partial, kept 9 dropped 2, feedback 0/1 kept, 185.5s, net 17.705 Wh
+[47/100] ult_15450 cc=11: partial, kept 9 dropped 1, feedback 0/0 kept, 22.8s, net 2.143 Wh
+[48/100] ult_10589 cc=17: partial, kept 8 dropped 2, feedback 0/1 kept, 164.7s, net 15.782 Wh
+[49/100] ult_10435 cc=13: partial, kept 3 dropped 5, feedback 1/2 kept, 266.7s, net 19.658 Wh
+[50/100] ult_2943 cc=16: partial, kept 7 dropped 7, feedback 0/1 kept, 122.3s, net 11.741 Wh
+[51/100] ult_2437 cc=11: partial, kept 5 dropped 4, feedback 0/1 kept, 82.0s, net 7.827 Wh
+[52/100] ult_3347 cc=16: ok, kept 9 dropped 0, feedback 1/1 kept, 82.8s, net 7.875 Wh
+[53/100] ult_9289 cc=15: partial, kept 8 dropped 8, feedback 0/1 kept, 114.3s, net 10.899 Wh
+[54/100] ult_5771 cc=19: partial, kept 15 dropped 6, feedback 1/2 kept, 210.3s, net 20.076 Wh
+[55/100] ult_11083 cc=10: ok, kept 10 dropped 0, feedback 2/3 kept, 122.1s, net 11.602 Wh
+[56/100] ult_3138 cc=11: partial, kept 2 dropped 9, feedback 2/3 kept, 196.9s, net 18.743 Wh
+[57/100] ult_10140 cc=10: partial, kept 9 dropped 1, feedback 2/3 kept, 330.8s, net 31.682 Wh
+[58/100] ult_16093 cc=12: ok, kept 16 dropped 0, feedback 2/3 kept, 196.4s, net 18.641 Wh
+[59/100] ult_16294 cc=10: partial, kept 3 dropped 3, feedback 0/1 kept, 100.3s, net 9.571 Wh
+[60/100] ult_15714 cc=11: ok, kept 12 dropped 0, feedback 0/0 kept, 13.8s, net 1.269 Wh
+[61/100] ult_10253 cc=14: ok, kept 9 dropped 0, feedback 0/1 kept, 53.8s, net 5.083 Wh
+[62/100] ult_6879 cc=17: partial, kept 6 dropped 5, feedback 3/3 kept, 127.2s, net 12.001 Wh
+[63/100] ult_7284 cc=12: partial, kept 1 dropped 10, feedback 1/2 kept, 138.2s, net 13.117 Wh
+[64/100] ult_9055 cc=32: partial, kept 4 dropped 10, feedback 0/1 kept, 147.4s, net 13.991 Wh
+[65/100] ult_18090 cc=14: partial, kept 8 dropped 3, feedback 0/1 kept, 95.5s, net 9.051 Wh
+[66/100] ult_10 cc=12: partial, kept 19 dropped 7, feedback 1/2 kept, 171.5s, net 16.256 Wh
+[67/100] ult_2920 cc=11: partial, kept 12 dropped 1, feedback 0/1 kept, 130.9s, net 12.408 Wh
+[68/100] ult_15344 cc=13: partial, kept 6 dropped 8, feedback 0/1 kept, 96.8s, net 9.157 Wh
+[69/100] ult_1546 cc=11: partial, kept 4 dropped 12, feedback 0/1 kept, 73.3s, net 6.887 Wh
+[70/100] ult_1372 cc=19: partial, kept 12 dropped 8, feedback 0/1 kept, 98.1s, net 9.283 Wh
+[71/100] ult_8497 cc=20: partial, kept 5 dropped 9, feedback 1/2 kept, 275.7s, net 15.551 Wh
+[72/100] ult_16941 cc=13: ok, kept 13 dropped 0, feedback 0/0 kept, 21.8s, net 1.999 Wh
+[73/100] ult_16702 cc=34: partial, kept 8 dropped 3, feedback 2/3 kept, 180.5s, net 16.963 Wh
+[74/100] ult_13096 cc=14: partial, kept 2 dropped 5, feedback 0/1 kept, 110.6s, net 10.489 Wh
+[75/100] ult_17782 cc=19: partial, kept 1 dropped 13, feedback 0/1 kept, 174.6s, net 16.519 Wh
+[76/100] ult_2200 cc=12: ok, kept 9 dropped 0, feedback 0/0 kept, 22.5s, net 2.101 Wh
+[77/100] ult_13762 cc=10: partial, kept 9 dropped 6, feedback 0/0 kept, 45.3s, net 4.243 Wh
+[78/100] ult_14399 cc=12: ok, kept 12 dropped 0, feedback 0/0 kept, 9.7s, net 0.899 Wh
+[79/100] ult_13716 cc=11: partial, kept 18 dropped 1, feedback 3/3 kept, 223.8s, net 21.020 Wh
+[80/100] ult_3373 cc=13: partial, kept 2 dropped 7, feedback 3/3 kept, 175.8s, net 16.618 Wh
+[81/100] ult_17696 cc=10: partial, kept 2 dropped 15, feedback 1/2 kept, 140.2s, net 13.317 Wh
+[82/100] ult_9779 cc=14: partial, kept 15 dropped 1, feedback 1/2 kept, 106.9s, net 10.062 Wh
+[83/100] ult_10159 cc=10: partial, kept 5 dropped 5, feedback 0/1 kept, 93.4s, net 8.907 Wh
+[84/100] ult_6474 cc=11: ok, kept 12 dropped 0, feedback 0/0 kept, 31.6s, net 2.973 Wh
+[85/100] ult_16880 cc=12: partial, kept 8 dropped 18, feedback 0/1 kept, 117.9s, net 11.212 Wh
+[86/100] ult_14054 cc=16: ok, kept 9 dropped 0, feedback 0/0 kept, 25.6s, net 2.415 Wh
+[87/100] ult_17838 cc=10: partial, kept 7 dropped 3, feedback 0/1 kept, 111.5s, net 10.556 Wh
+[88/100] ult_10644 cc=11: partial, kept 4 dropped 3, feedback 1/2 kept, 173.8s, net 16.480 Wh
+[89/100] ult_10882 cc=10: ok, kept 10 dropped 0, feedback 0/0 kept, 14.3s, net 1.335 Wh
+[90/100] ult_14835 cc=10: partial, kept 1 dropped 6, feedback 0/1 kept, 189.8s, net 18.219 Wh
+[91/100] ult_12056 cc=25: partial, kept 15 dropped 17, feedback 1/2 kept, 192.2s, net 18.261 Wh
+[92/100] ult_2584 cc=12: none_pass, kept 0 dropped 9, feedback 0/1 kept, 164.7s, net 15.672 Wh
+[93/100] ult_12331 cc=12: partial, kept 9 dropped 3, feedback 0/1 kept, 80.5s, net 7.602 Wh
+[94/100] ult_4148 cc=10: ok, kept 13 dropped 0, feedback 0/0 kept, 15.6s, net 1.476 Wh
+[95/100] ult_17204 cc=12: partial, kept 3 dropped 6, feedback 1/2 kept, 140.7s, net 13.292 Wh
+[96/100] ult_7933 cc=12: partial, kept 4 dropped 4, feedback 0/1 kept, 118.5s, net 11.227 Wh
+[97/100] ult_4435 cc=13: partial, kept 14 dropped 2, feedback 0/1 kept, 78.6s, net 7.406 Wh
+[98/100] ult_11062 cc=10: ok, kept 9 dropped 0, feedback 1/2 kept, 146.7s, net 13.957 Wh
+[99/100] ult_11651 cc=18: partial, kept 10 dropped 1, feedback 2/2 kept, 209.5s, net 19.842 Wh
+[100/100] ult_9173 cc=10: ok, kept 16 dropped 0, feedback 1/2 kept, 86.4s, net 8.098 Wh
+=== Sat Dec 19 17:27:25 UTC 2026 4) variants and evaluation ===
+policy       n rounds used   net Wh  internal kills
+k0         100        0.00    5.274               0
+k1         100        1.00    9.095             127
+k2         100        1.81   13.473             208
+k3         100        2.37   16.206             241
+stopfail   100        1.65   11.920             178
+lam0.5     100        1.79   13.629             193
+lam1       100        1.49   12.103             178
+lam2       100        1.39   11.569             172
+evaluating 1100 suites with 32 workers
+
+generator                n   net Wh  line%  branch%   mut%
+ecotg4-qwen-coder-32b-awq-k0 100    5.274   81.6     73.0   56.5
+ecotg4-qwen-coder-32b-awq-k1 100    9.095   86.6     79.3   62.3
+ecotg4-qwen-coder-32b-awq-k2 100   13.473   88.5     81.5   65.3
+ecotg4-qwen-coder-32b-awq-k3 100   16.206   89.2     82.5   67.0
+ecotg4-qwen-coder-32b-awq-lam0.5 100   13.629   88.2     81.1   65.2
+ecotg4-qwen-coder-32b-awq-lam1 100   12.103   87.9     80.8   64.6
+ecotg4-qwen-coder-32b-awq-lam2 100   11.569   87.7     80.6   64.3
+ecotg4-qwen-coder-32b-awq-stopfail 100   11.920   87.4     80.5   63.9
+mutgen-qwen-coder-32b-awq 100   11.385   88.0     80.6   64.6
+pynguin60              100    0.249   71.7     62.1   32.5
+qwen-coder-32b-awq     100    5.274   81.6     73.0   56.5
+
+results: /home/administrator/ecotg/runs/router/results.csv
+=== Sat Dec 19 18:20:54 UTC 2026 router v4 run finished; results_router.csv and ecotg_router.jsonl copied to Downloads ===

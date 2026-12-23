@@ -1,0 +1,24 @@
+=== Sun Dec 20 14:05:13 UTC 2026 building Pynguin + G4 (+ rounds) combinations ===
+variant                               n   net Wh
+hyb-qwen-coder-32b-awq-k0           100    5.523
+hyb-qwen-coder-32b-awq-k1           100    9.345
+hyb-qwen-coder-32b-awq-k2           100   13.722
+hyb-qwen-coder-32b-awq-k3           100   16.456
+hyb-qwen-coder-32b-awq-gate-k1      100    9.272
+hyb-qwen-coder-32b-awq-gate-k2      100   13.482
+hyb-qwen-coder-32b-awq-gate-k3      100   16.215
+gate: rounds skipped for 21 functions (Pynguin + G4 already complete)
+=== Sun Dec 20 14:08:26 UTC 2026 Cosmic Ray scoring of the combinations ===
+evaluating 700 suites with 32 workers
+
+generator                n   net Wh  line%  branch%   mut%
+hyb-qwen-coder-32b-awq-gate-k1 100    9.272   93.3     86.6   67.8
+hyb-qwen-coder-32b-awq-gate-k2 100   13.482   93.8     87.4   70.0
+hyb-qwen-coder-32b-awq-gate-k3 100   16.215   94.2     88.0   71.2
+hyb-qwen-coder-32b-awq-k0 100    5.523   92.3     85.2   64.1
+hyb-qwen-coder-32b-awq-k1 100    9.345   93.3     86.6   67.8
+hyb-qwen-coder-32b-awq-k2 100   13.722   93.8     87.4   70.1
+hyb-qwen-coder-32b-awq-k3 100   16.456   94.2     88.0   71.2
+
+results: /home/administrator/ecotg/runs/router/results_hyb.csv
+=== Sun Dec 20 14:57:14 UTC 2026 hybrid check finished; results_hyb.csv copied to Downloads ===

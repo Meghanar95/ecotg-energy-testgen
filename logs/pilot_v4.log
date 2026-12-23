@@ -1,0 +1,71 @@
+=== Fri Dec 18 06:19:06 UTC 2026 Pynguin (60 s budget) ===
+pynguin60 rep0: 10 subjects, 0 to do
+=== Fri Dec 18 06:19:07 UTC 2026 LLM qwen-coder-1.5b ===
+qwen-coder-1.5b rep0: 10 subjects, 10 to do
+FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:15<00:00, 15.23s/it]
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:15<00:00, 15.23s/it]
+
+idle power: GPU 30.3 W, CPU 92.9 W
+[1/10] ult_4515 cc=15: none_pass, kept 0 dropped 1, 23.6s, net 2.145 Wh
+[2/10] ult_2288 cc=12: none_pass, kept 0 dropped 1, 15.3s, net 1.433 Wh
+[3/10] ult_10846 cc=18: none_pass, kept 0 dropped 1, 21.8s, net 2.044 Wh
+[4/10] ult_6065 cc=10: none_pass, kept 0 dropped 1, 23.6s, net 2.229 Wh
+[5/10] ult_1583 cc=17: none_pass, kept 0 dropped 1, 14.8s, net 1.385 Wh
+[6/10] ult_2348 cc=13: no_output, kept 0 dropped 0, 23.1s, net 2.208 Wh
+[7/10] ult_16131 cc=10: none_pass, kept 0 dropped 1, 14.8s, net 1.377 Wh
+[8/10] ult_5704 cc=17: none_pass, kept 0 dropped 1, 23.8s, net 2.246 Wh
+[9/10] ult_4959 cc=10: none_pass, kept 0 dropped 1, 23.6s, net 2.232 Wh
+[10/10] ult_1430 cc=10: none_pass, kept 0 dropped 1, 14.8s, net 1.387 Wh
+=== Fri Dec 18 06:24:42 UTC 2026 LLM qwen-coder-7b ===
+qwen-coder-7b rep0: 10 subjects, 10 to do
+FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+Loading safetensors checkpoint shards:  25% Completed | 1/4 [00:25<01:15, 25.02s/it]
+Loading safetensors checkpoint shards:  50% Completed | 2/4 [00:48<00:48, 24.24s/it]
+Loading safetensors checkpoint shards:  75% Completed | 3/4 [01:10<00:23, 23.02s/it]
+Loading safetensors checkpoint shards: 100% Completed | 4/4 [01:15<00:00, 16.00s/it]
+Loading safetensors checkpoint shards: 100% Completed | 4/4 [01:15<00:00, 18.88s/it]
+
+idle power: GPU 35.4 W, CPU 94.0 W
+[1/10] ult_4515 cc=15: none_pass, kept 0 dropped 7, 20.0s, net 1.767 Wh
+[2/10] ult_2288 cc=12: partial, kept 9 dropped 2, 31.6s, net 3.007 Wh
+[3/10] ult_10846 cc=18: none_pass, kept 0 dropped 4, 78.9s, net 7.584 Wh
+[4/10] ult_6065 cc=10: none_pass, kept 0 dropped 1, 42.2s, net 4.037 Wh
+[5/10] ult_1583 cc=17: none_pass, kept 0 dropped 1, 68.0s, net 6.374 Wh
+[6/10] ult_2348 cc=13: partial, kept 11 dropped 3, 48.1s, net 4.571 Wh
+[7/10] ult_16131 cc=10: none_pass, kept 0 dropped 1, 92.0s, net 8.772 Wh
+[8/10] ult_5704 cc=17: none_pass, kept 0 dropped 1, 91.8s, net 8.846 Wh
+[9/10] ult_4959 cc=10: none_pass, kept 0 dropped 8, 42.2s, net 4.054 Wh
+[10/10] ult_1430 cc=10: partial, kept 1 dropped 9, 38.5s, net 3.719 Wh
+=== Fri Dec 18 06:36:53 UTC 2026 LLM qwen-coder-32b-awq ===
+qwen-coder-32b-awq rep0: 10 subjects, 10 to do
+FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+Loading safetensors checkpoint shards:  20% Completed | 1/5 [00:18<01:15, 18.83s/it]
+Loading safetensors checkpoint shards:  40% Completed | 2/5 [00:38<00:57, 19.24s/it]
+Loading safetensors checkpoint shards:  60% Completed | 3/5 [00:57<00:38, 19.22s/it]
+Loading safetensors checkpoint shards:  80% Completed | 4/5 [01:16<00:19, 19.27s/it]
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [01:34<00:00, 18.51s/it]
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [01:34<00:00, 18.82s/it]
+
+idle power: GPU 36.9 W, CPU 99.4 W
+[1/10] ult_4515 cc=15: partial, kept 2 dropped 8, 71.1s, net 6.517 Wh
+[2/10] ult_2288 cc=12: ok, kept 9 dropped 0, 54.3s, net 5.060 Wh
+[3/10] ult_10846 cc=18: partial, kept 1 dropped 4, 100.9s, net 9.488 Wh
+[4/10] ult_6065 cc=10: ok, kept 8 dropped 0, 38.9s, net 3.623 Wh
+[5/10] ult_1583 cc=17: none_pass, kept 0 dropped 19, 110.9s, net 10.428 Wh
+[6/10] ult_2348 cc=13: partial, kept 10 dropped 1, 117.2s, net 11.110 Wh
+[7/10] ult_16131 cc=10: none_pass, kept 0 dropped 7, 61.8s, net 5.895 Wh
+[8/10] ult_5704 cc=17: partial, kept 4 dropped 2, 63.3s, net 5.966 Wh
+[9/10] ult_4959 cc=10: partial, kept 4 dropped 5, 64.8s, net 6.119 Wh
+[10/10] ult_1430 cc=10: partial, kept 8 dropped 1, 44.5s, net 4.209 Wh
+=== Fri Dec 18 06:52:36 UTC 2026 Evaluation (coverage + mutation) ===
+evaluating 40 suites with 32 workers
+
+generator                n   net Wh  line%  branch%   mut%
+pynguin60               10    0.201   61.5     47.8   28.7
+qwen-coder-1.5b         10    1.868    0.0      0.0    0.0
+qwen-coder-32b-awq      10    6.842   64.8     59.1   45.0
+qwen-coder-7b           10    5.273   15.6     10.5    7.4
+
+results: /home/administrator/ecotg/runs/pilot/results.csv
+=== Fri Dec 18 06:55:43 UTC 2026 pilot finished ===

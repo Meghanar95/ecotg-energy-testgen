@@ -1,0 +1,125 @@
+=== Sat Dec 19 07:17:39 UTC 2026 archiving EcoTG v2 runs ===
+=== Sat Dec 19 07:17:39 UTC 2026 EcoTG v3 with qwen-coder-32b-awq (from Pynguin 60 s) ===
+ecotg-qwen-coder-32b-awq-raw rep0: 10 subjects, 10 to do
+
+idle power: GPU 33.6 W, CPU 90.2 W
+    round 1 [residual]: survivors 18->10, cov 0->18, kept=True, 54.1s, net 4.862 Wh
+    round 2 [residual]: survivors 10->10, cov 18->18, kept=False, 66.0s, net 6.165 Wh
+    round 3 [fresh]: survivors 10->9, cov 18->18, kept=True, 87.5s, net 8.160 Wh
+[1/10] ult_13355 cc=11: 3 rounds, kept 2, LLM net 19.187 Wh (+ Pynguin -0.001 Wh)
+    round 1 [residual]: survivors 0->0, cov 37->42, kept=True, 47.9s, net 4.477 Wh
+    round 2 [residual]: survivors 0->0, cov 42->42, kept=False, 0.6s, net 0.019 Wh
+[2/10] ult_12521 cc=10: 2 rounds, kept 1, LLM net 4.496 Wh (+ Pynguin 0.374 Wh)
+    round 1 [residual]: survivors 12->12, cov 56->56, kept=False, 62.0s, net 5.825 Wh
+    round 2 [fresh]: survivors 12->12, cov 56->56, kept=False, 68.4s, net 6.386 Wh
+[3/10] ult_3137 cc=14: 2 rounds, kept 0, LLM net 12.211 Wh (+ Pynguin 0.414 Wh)
+    round 1 [residual]: survivors 20->17, cov 17->26, kept=True, 49.7s, net 4.610 Wh
+    round 2 [residual]: survivors 17->14, cov 26->43, kept=True, 52.0s, net 4.853 Wh
+    round 3 [residual]: survivors 14->14, cov 43->43, kept=False, 49.9s, net 4.721 Wh
+[4/10] ult_11633 cc=22: 3 rounds, kept 2, LLM net 14.184 Wh (+ Pynguin 0.422 Wh)
+    round 1 [residual]: survivors 7->0, cov 25->29, kept=True, 30.3s, net 2.822 Wh
+    round 2 [residual]: survivors 0->0, cov 29->29, kept=False, 0.8s, net 0.030 Wh
+[5/10] ult_1391 cc=12: 2 rounds, kept 1, LLM net 2.852 Wh (+ Pynguin 0.506 Wh)
+    round 1 [residual]: survivors 14->6, cov 48->50, kept=True, 45.0s, net 4.239 Wh
+    round 2 [residual]: survivors 6->6, cov 50->50, kept=False, 46.9s, net 4.417 Wh
+    round 3 [fresh]: survivors 6->6, cov 50->50, kept=False, 74.5s, net 7.075 Wh
+[6/10] ult_1287 cc=13: 3 rounds, kept 1, LLM net 15.730 Wh (+ Pynguin 0.435 Wh)
+    round 1 [residual]: survivors 16->16, cov 29->29, kept=False, 64.1s, net 6.079 Wh
+    round 2 [fresh]: survivors 16->16, cov 29->29, kept=False, 77.1s, net 7.388 Wh
+[7/10] ult_1021 cc=13: 2 rounds, kept 0, LLM net 13.467 Wh (+ Pynguin 0.501 Wh)
+    round 1 [residual]: survivors 20->0, cov 8->19, kept=True, 63.3s, net 6.042 Wh
+    round 2 [residual]: survivors 0->0, cov 19->19, kept=False, 1.1s, net 0.045 Wh
+[8/10] ult_1844 cc=14: 2 rounds, kept 1, LLM net 6.087 Wh (+ Pynguin 0.497 Wh)
+    round 1 [residual]: survivors 19->10, cov 10->24, kept=True, 57.1s, net 5.416 Wh
+    round 2 [residual]: survivors 10->10, cov 24->24, kept=False, 64.4s, net 6.151 Wh
+    round 3 [fresh]: survivors 10->9, cov 24->24, kept=True, 93.6s, net 9.021 Wh
+[9/10] ult_11632 cc=14: 3 rounds, kept 2, LLM net 20.587 Wh (+ Pynguin 0.462 Wh)
+    round 1 [residual]: survivors 9->0, cov 19->25, kept=True, 53.6s, net 5.123 Wh
+    round 2 [residual]: survivors 0->0, cov 25->25, kept=False, 1.1s, net 0.048 Wh
+[10/10] ult_2043 cc=11: 2 rounds, kept 1, LLM net 5.171 Wh (+ Pynguin 0.476 Wh)
+=== Sat Dec 19 07:41:59 UTC 2026 EcoTG v3 with qwen-coder-7b (from Pynguin 60 s) ===
+ecotg-qwen-coder-7b-raw rep0: 10 subjects, 10 to do
+
+idle power: GPU 32.5 W, CPU 98.2 W
+    round 1 [residual]: survivors 18->15, cov 0->12, kept=True, 38.0s, net 3.492 Wh
+    round 2 [residual]: survivors 15->15, cov 12->12, kept=False, 45.5s, net 4.237 Wh
+    round 3 [fresh]: survivors 15->15, cov 12->16, kept=True, 69.3s, net 6.589 Wh
+[1/10] ult_13355 cc=11: 3 rounds, kept 2, LLM net 14.317 Wh (+ Pynguin -0.001 Wh)
+    round 1 [residual]: survivors 0->0, cov 37->42, kept=True, 8.5s, net 0.772 Wh
+    round 2 [residual]: survivors 0->0, cov 42->42, kept=False, 0.6s, net 0.024 Wh
+[2/10] ult_12521 cc=10: 2 rounds, kept 1, LLM net 0.796 Wh (+ Pynguin 0.374 Wh)
+    round 1 [residual]: survivors 12->12, cov 56->56, kept=False, 26.6s, net 2.501 Wh
+    round 2 [fresh]: survivors 12->12, cov 56->56, kept=False, 40.8s, net 3.864 Wh
+[3/10] ult_3137 cc=14: 2 rounds, kept 0, LLM net 6.365 Wh (+ Pynguin 0.414 Wh)
+    round 1 [residual]: survivors 20->17, cov 17->37, kept=True, 39.3s, net 3.720 Wh
+    round 2 [residual]: survivors 17->17, cov 37->37, kept=False, 38.3s, net 3.668 Wh
+    round 3 [fresh]: survivors 17->17, cov 37->37, kept=False, 73.9s, net 7.020 Wh
+[4/10] ult_11633 cc=22: 3 rounds, kept 1, LLM net 14.408 Wh (+ Pynguin 0.422 Wh)
+    round 1 [residual]: survivors 7->0, cov 25->29, kept=True, 39.1s, net 3.674 Wh
+    round 2 [residual]: survivors 0->0, cov 29->29, kept=False, 0.8s, net 0.031 Wh
+[5/10] ult_1391 cc=12: 2 rounds, kept 1, LLM net 3.705 Wh (+ Pynguin 0.506 Wh)
+    round 1 [residual]: survivors 14->9, cov 48->50, kept=True, 29.5s, net 2.731 Wh
+    round 2 [residual]: survivors 9->8, cov 50->50, kept=True, 50.7s, net 4.791 Wh
+    round 3 [residual]: survivors 8->8, cov 50->50, kept=False, 35.2s, net 3.261 Wh
+[6/10] ult_1287 cc=13: 3 rounds, kept 2, LLM net 10.784 Wh (+ Pynguin 0.435 Wh)
+    round 1 [residual]: survivors 16->16, cov 29->29, kept=False, 46.8s, net 4.440 Wh
+    round 2 [fresh]: survivors 16->16, cov 29->38, kept=True, 79.9s, net 7.562 Wh
+    round 3 [residual]: survivors 16->16, cov 38->38, kept=False, 47.3s, net 4.496 Wh
+[7/10] ult_1021 cc=13: 3 rounds, kept 1, LLM net 16.498 Wh (+ Pynguin 0.501 Wh)
+    round 1 [residual]: survivors 20->4, cov 8->18, kept=True, 32.8s, net 3.053 Wh
+    round 2 [residual]: survivors 4->0, cov 18->18, kept=True, 29.7s, net 2.748 Wh
+    round 3 [residual]: survivors 0->0, cov 18->18, kept=False, 15.4s, net 1.364 Wh
+[8/10] ult_1844 cc=14: 3 rounds, kept 2, LLM net 7.165 Wh (+ Pynguin 0.497 Wh)
+    round 1 [residual]: survivors 19->17, cov 10->22, kept=True, 32.6s, net 3.024 Wh
+    round 2 [residual]: survivors 17->17, cov 22->22, kept=False, 28.2s, net 2.594 Wh
+    round 3 [fresh]: survivors 17->17, cov 22->22, kept=False, 54.3s, net 5.090 Wh
+[9/10] ult_11632 cc=14: 3 rounds, kept 1, LLM net 10.708 Wh (+ Pynguin 0.462 Wh)
+    round 1 [residual]: survivors 9->0, cov 19->25, kept=True, 39.9s, net 3.717 Wh
+    round 2 [residual]: survivors 0->0, cov 25->25, kept=False, 1.1s, net 0.046 Wh
+[10/10] ult_2043 cc=11: 2 rounds, kept 1, LLM net 3.763 Wh (+ Pynguin 0.476 Wh)
+=== Sat Dec 19 07:59:59 UTC 2026 stopping-policy variants for qwen-coder-32b-awq ===
+policy       n rounds used   net Wh  internal kills
+k1          10        1.00    5.358              64
+k2          10        2.00    8.908              67
+k3          10        2.40   11.806              69
+stopfail    10        1.90    8.003              67
+lam0.5      10        2.30   11.804              69
+lam1        10        2.10   10.847              66
+lam2        10        1.40    6.743              64
+=== Sat Dec 19 07:59:59 UTC 2026 stopping-policy variants for qwen-coder-7b ===
+policy       n rounds used   net Wh  internal kills
+k1          10        1.00    3.521              45
+k2          10        2.00    6.477              50
+k3          10        2.60    9.259              50
+stopfail    10        2.00    5.797              50
+lam0.5      10        2.30    8.481              50
+lam1        10        1.70    5.561              50
+lam2        10        1.40    4.943              49
+=== Sat Dec 19 07:59:59 UTC 2026 Evaluation of all generators ===
+evaluating 210 suites with 32 workers
+
+generator                n   net Wh  line%  branch%   mut%
+coverup-qwen-coder-32b-awq  10    7.955   83.5     78.4   67.7
+ecotg-qwen-coder-32b-awq-k1  10    5.358   81.4     78.3   64.1
+ecotg-qwen-coder-32b-awq-k2  10    8.908   83.3     81.2   65.3
+ecotg-qwen-coder-32b-awq-k3  10   11.806   83.3     81.2   65.6
+ecotg-qwen-coder-32b-awq-lam0.5  10   11.804   83.3     81.2   65.6
+ecotg-qwen-coder-32b-awq-lam1  10   10.847   81.4     78.3   64.4
+ecotg-qwen-coder-32b-awq-lam2  10    6.743   81.4     78.3   64.1
+ecotg-qwen-coder-32b-awq-stopfail  10    8.003   83.3     81.2   65.3
+ecotg-qwen-coder-7b-k1  10    3.521   80.1     76.3   51.6
+ecotg-qwen-coder-7b-k2  10    6.477   81.6     77.9   55.6
+ecotg-qwen-coder-7b-k3  10    9.259   83.1     78.7   55.9
+ecotg-qwen-coder-7b-lam0.5  10    8.481   83.1     78.7   55.9
+ecotg-qwen-coder-7b-lam1  10    5.561   81.6     77.9   55.6
+ecotg-qwen-coder-7b-lam2  10    4.943   81.6     77.9   55.0
+ecotg-qwen-coder-7b-stopfail  10    5.797   80.1     76.3   55.2
+hybrid-qwen-coder-7b-p60  10    4.403   83.0     79.3   52.4
+mutgen-qwen-coder-32b-awq  10   10.627   89.8     85.1   72.1
+pynguin60               10    0.409   61.5     50.2   28.6
+qwen-coder-1.5b         10    1.740   13.7      9.6    7.1
+qwen-coder-32b-awq      10    5.613   81.3     75.1   65.3
+qwen-coder-7b           10    4.514   64.8     57.6   44.3
+
+results: /home/administrator/ecotg/runs/pilot/results.csv
+=== Sat Dec 19 08:07:26 UTC 2026 EcoTG v3 pilot finished; results.csv and ecotg.jsonl copied to Downloads ===
