@@ -1,5 +1,7 @@
 # Replication package: EcoTG, energy-aware hybrid unit test generation
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25553821.svg)](https://doi.org/10.5281/zenodo.25553821)
+
 This package reproduces every number, table and figure of the paper
 "EcoTG: Energy-Aware Hybrid Unit Test Generation with Search-Based and LLM Tiers"
 (Meghana R and Piyush Kumar Pareek, NMIT / VTU), submitted to the *International Journal of Advanced
@@ -75,4 +77,4 @@ redistributed here.
 
 ## Citation
 
-See `CITATION.cff`. Please cite the paper and the archived version of this package (Zenodo DOI to be added).
+See `CITATION.cff`. Please cite the paper and the archived version of this package: Meghana R and Piyush Kumar Pareek, *Replication package for EcoTG*, v1.0.0, Zenodo, 2026, doi: [10.5281/zenodo.25553821](https://doi.org/10.5281/zenodo.25553821).

@@ -9,6 +9,7 @@ authors:
   - family-names: "Pareek"
     given-names: "Piyush Kumar"
     affiliation: "Nitte Meenakshi Institute of Technology, Nitte (Deemed to be University), Bengaluru; Visvesvaraya Technological University, Belagavi"
+doi: "10.5281/zenodo.25553821"
 repository-code: "https://github.com/Meghanar95/ecotg-energy-testgen"
 license: MIT
 version: "1.0.0"
