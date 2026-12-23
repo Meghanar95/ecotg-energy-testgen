@@ -1,0 +1,976 @@
+{
+ "gen": {
+  "MF": {
+   "net_wh": 10.85,
+   "line_cov": 88.282,
+   "branch_cov": 78.223,
+   "mut_score": 65.632,
+   "seconds": 120.933,
+   "tokens_out": 4494.25,
+   "llm_calls": 5.292
+  },
+  "MF-1R": {
+   "net_wh": 9.288,
+   "line_cov": 86.336,
+   "branch_cov": 75.916,
+   "mut_score": 63.342,
+   "seconds": 99.191,
+   "tokens_out": 3688.733,
+   "llm_calls": 4.342
+  },
+  "CF": {
+   "net_wh": 8.871,
+   "line_cov": 88.896,
+   "branch_cov": 79.137,
+   "mut_score": 64.461,
+   "seconds": 92.499,
+   "tokens_out": 3521.875,
+   "llm_calls": 4.6
+  },
+  "CF-1R": {
+   "net_wh": 7.509,
+   "line_cov": 88.493,
+   "branch_cov": 78.792,
+   "mut_score": 63.517,
+   "seconds": 81.57,
+   "tokens_out": 3133.458,
+   "llm_calls": 4.017
+  },
+  "NoPyn-1R": {
+   "net_wh": 9.271,
+   "line_cov": 87.967,
+   "branch_cov": 78.113,
+   "mut_score": 64.074,
+   "seconds": 100.847,
+   "tokens_out": 1507.942,
+   "llm_calls": 1.65
+  },
+  "EcoTG-k1": {
+   "net_wh": 9.518,
+   "line_cov": 92.805,
+   "branch_cov": 84.646,
+   "mut_score": 69.132,
+   "seconds": 160.332,
+   "tokens_out": 3982.617,
+   "llm_calls": 4.35
+  },
+  "EcoTG-k0": {
+   "net_wh": 5.924,
+   "line_cov": 89.628,
+   "branch_cov": 80.976,
+   "mut_score": 62.644,
+   "seconds": 117.874,
+   "tokens_out": 3982.617,
+   "llm_calls": 4.35
+  },
+  "LLM-32B": {
+   "net_wh": 5.529,
+   "line_cov": 80.049,
+   "branch_cov": 69.202,
+   "mut_score": 54.722,
+   "seconds": 57.171,
+   "tokens_out": 2213.033,
+   "llm_calls": 2.742
+  }
+ },
+ "cmp": {
+  "EcoTG-k1 vs MF-1R": {
+   "mut_score": {
+    "mean_ci": [
+     5.79,
+     3.53,
+     8.24
+    ],
+    "wins": 73,
+    "ties": 28,
+    "losses": 19,
+    "wilcoxon_p": 1.1e-07
+   },
+   "line_cov": {
+    "mean_ci": [
+     6.47,
+     3.97,
+     9.25
+    ],
+    "wins": 38,
+    "ties": 74,
+    "losses": 8,
+    "wilcoxon_p": 2.4e-06
+   },
+   "branch_cov": {
+    "mean_ci": [
+     8.73,
+     5.78,
+     11.89
+    ],
+    "wins": 44,
+    "ties": 69,
+    "losses": 7,
+    "wilcoxon_p": 5.6e-08
+   },
+   "net_wh": {
+    "mean_ci": [
+     0.23,
+     -0.01,
+     0.47
+    ],
+    "wins": 70,
+    "ties": 8,
+    "losses": 42,
+    "wilcoxon_p": 0.016
+   }
+  },
+  "EcoTG-k1 vs CF-1R": {
+   "mut_score": {
+    "mean_ci": [
+     5.62,
+     2.93,
+     8.42
+    ],
+    "wins": 74,
+    "ties": 29,
+    "losses": 17,
+    "wilcoxon_p": 3.5e-08
+   },
+   "line_cov": {
+    "mean_ci": [
+     4.31,
+     1.72,
+     6.89
+    ],
+    "wins": 37,
+    "ties": 73,
+    "losses": 10,
+    "wilcoxon_p": 0.0003
+   },
+   "branch_cov": {
+    "mean_ci": [
+     5.85,
+     2.41,
+     9.18
+    ],
+    "wins": 41,
+    "ties": 68,
+    "losses": 11,
+    "wilcoxon_p": 2.4e-05
+   },
+   "net_wh": {
+    "mean_ci": [
+     2.01,
+     1.66,
+     2.37
+    ],
+    "wins": 107,
+    "ties": 1,
+    "losses": 12,
+    "wilcoxon_p": 3e-17
+   }
+  },
+  "MF vs MF-1R": {
+   "mut_score": {
+    "mean_ci": [
+     2.29,
+     0.93,
+     3.99
+    ],
+    "wins": 26,
+    "ties": 87,
+    "losses": 7,
+    "wilcoxon_p": 0.00071
+   },
+   "line_cov": {
+    "mean_ci": [
+     1.95,
+     0.62,
+     3.63
+    ],
+    "wins": 12,
+    "ties": 105,
+    "losses": 3,
+    "wilcoxon_p": 0.0054
+   },
+   "branch_cov": {
+    "mean_ci": [
+     2.31,
+     0.88,
+     4.0
+    ],
+    "wins": 14,
+    "ties": 103,
+    "losses": 3,
+    "wilcoxon_p": 0.0013
+   },
+   "net_wh": {
+    "mean_ci": [
+     1.56,
+     1.03,
+     2.15
+    ],
+    "wins": 49,
+    "ties": 3,
+    "losses": 68,
+    "wilcoxon_p": 0.011
+   }
+  },
+  "CF vs CF-1R": {
+   "mut_score": {
+    "mean_ci": [
+     0.94,
+     -0.57,
+     2.64
+    ],
+    "wins": 14,
+    "ties": 96,
+    "losses": 10,
+    "wilcoxon_p": 0.39
+   },
+   "line_cov": {
+    "mean_ci": [
+     0.4,
+     -1.12,
+     2.01
+    ],
+    "wins": 8,
+    "ties": 105,
+    "losses": 7,
+    "wilcoxon_p": 0.6
+   },
+   "branch_cov": {
+    "mean_ci": [
+     0.35,
+     -1.58,
+     2.31
+    ],
+    "wins": 10,
+    "ties": 103,
+    "losses": 7,
+    "wilcoxon_p": 0.7
+   },
+   "net_wh": {
+    "mean_ci": [
+     1.36,
+     0.98,
+     1.78
+    ],
+    "wins": 107,
+    "ties": 7,
+    "losses": 6,
+    "wilcoxon_p": 2e-17
+   }
+  },
+  "NoPyn-1R vs LLM-32B": {
+   "mut_score": {
+    "mean_ci": [
+     9.35,
+     6.65,
+     12.36
+    ],
+    "wins": 61,
+    "ties": 59,
+    "losses": 0,
+    "wilcoxon_p": 1.1e-11
+   },
+   "line_cov": {
+    "mean_ci": [
+     7.92,
+     5.29,
+     10.85
+    ],
+    "wins": 46,
+    "ties": 74,
+    "losses": 0,
+    "wilcoxon_p": 3.5e-09
+   },
+   "branch_cov": {
+    "mean_ci": [
+     8.91,
+     6.28,
+     11.83
+    ],
+    "wins": 48,
+    "ties": 72,
+    "losses": 0,
+    "wilcoxon_p": 1.6e-09
+   },
+   "net_wh": {
+    "mean_ci": [
+     3.74,
+     3.41,
+     4.08
+    ],
+    "wins": 106,
+    "ties": 14,
+    "losses": 0,
+    "wilcoxon_p": 2e-21
+   }
+  },
+  "NoPyn-1R vs MF": {
+   "mut_score": {
+    "mean_ci": [
+     -1.56,
+     -3.99,
+     0.62
+    ],
+    "wins": 25,
+    "ties": 61,
+    "losses": 34,
+    "wilcoxon_p": 0.23
+   },
+   "line_cov": {
+    "mean_ci": [
+     -0.32,
+     -2.7,
+     1.95
+    ],
+    "wins": 18,
+    "ties": 83,
+    "losses": 19,
+    "wilcoxon_p": 0.95
+   },
+   "branch_cov": {
+    "mean_ci": [
+     -0.11,
+     -2.49,
+     2.15
+    ],
+    "wins": 20,
+    "ties": 79,
+    "losses": 21,
+    "wilcoxon_p": 0.87
+   },
+   "net_wh": {
+    "mean_ci": [
+     -1.58,
+     -2.21,
+     -0.99
+    ],
+    "wins": 49,
+    "ties": 5,
+    "losses": 66,
+    "wilcoxon_p": 0.00015
+   }
+  },
+  "NoPyn-1R vs MF-1R": {
+   "mut_score": {
+    "mean_ci": [
+     0.73,
+     -1.01,
+     2.42
+    ],
+    "wins": 37,
+    "ties": 55,
+    "losses": 28,
+    "wilcoxon_p": 0.26
+   },
+   "line_cov": {
+    "mean_ci": [
+     1.63,
+     -0.1,
+     3.49
+    ],
+    "wins": 24,
+    "ties": 82,
+    "losses": 14,
+    "wilcoxon_p": 0.062
+   },
+   "branch_cov": {
+    "mean_ci": [
+     2.2,
+     0.4,
+     4.05
+    ],
+    "wins": 25,
+    "ties": 78,
+    "losses": 17,
+    "wilcoxon_p": 0.035
+   },
+   "net_wh": {
+    "mean_ci": [
+     -0.02,
+     -0.3,
+     0.27
+    ],
+    "wins": 50,
+    "ties": 12,
+    "losses": 58,
+    "wilcoxon_p": 0.88
+   }
+  },
+  "NoPyn-1R vs CF": {
+   "mut_score": {
+    "mean_ci": [
+     -0.39,
+     -3.11,
+     2.34
+    ],
+    "wins": 37,
+    "ties": 55,
+    "losses": 28,
+    "wilcoxon_p": 0.53
+   },
+   "line_cov": {
+    "mean_ci": [
+     -0.93,
+     -3.26,
+     1.38
+    ],
+    "wins": 14,
+    "ties": 84,
+    "losses": 22,
+    "wilcoxon_p": 0.35
+   },
+   "branch_cov": {
+    "mean_ci": [
+     -1.02,
+     -3.86,
+     1.82
+    ],
+    "wins": 15,
+    "ties": 84,
+    "losses": 21,
+    "wilcoxon_p": 0.41
+   },
+   "net_wh": {
+    "mean_ci": [
+     0.4,
+     -0.2,
+     0.97
+    ],
+    "wins": 68,
+    "ties": 9,
+    "losses": 43,
+    "wilcoxon_p": 0.024
+   }
+  },
+  "NoPyn-1R vs CF-1R": {
+   "mut_score": {
+    "mean_ci": [
+     0.56,
+     -2.15,
+     3.34
+    ],
+    "wins": 37,
+    "ties": 55,
+    "losses": 28,
+    "wilcoxon_p": 0.2
+   },
+   "line_cov": {
+    "mean_ci": [
+     -0.53,
+     -2.55,
+     1.52
+    ],
+    "wins": 14,
+    "ties": 83,
+    "losses": 23,
+    "wilcoxon_p": 0.46
+   },
+   "branch_cov": {
+    "mean_ci": [
+     -0.68,
+     -3.24,
+     1.84
+    ],
+    "wins": 14,
+    "ties": 85,
+    "losses": 21,
+    "wilcoxon_p": 0.51
+   },
+   "net_wh": {
+    "mean_ci": [
+     1.76,
+     1.41,
+     2.12
+    ],
+    "wins": 102,
+    "ties": 2,
+    "losses": 16,
+    "wilcoxon_p": 6.8e-15
+   }
+  },
+  "EcoTG-k1 vs NoPyn-1R": {
+   "mut_score": {
+    "mean_ci": [
+     5.06,
+     3.08,
+     7.25
+    ],
+    "wins": 63,
+    "ties": 50,
+    "losses": 7,
+    "wilcoxon_p": 4.6e-09
+   },
+   "line_cov": {
+    "mean_ci": [
+     4.84,
+     2.9,
+     6.93
+    ],
+    "wins": 37,
+    "ties": 79,
+    "losses": 4,
+    "wilcoxon_p": 5.2e-06
+   },
+   "branch_cov": {
+    "mean_ci": [
+     6.53,
+     4.2,
+     9.07
+    ],
+    "wins": 39,
+    "ties": 76,
+    "losses": 5,
+    "wilcoxon_p": 6e-07
+   },
+   "net_wh": {
+    "mean_ci": [
+     0.25,
+     0.03,
+     0.46
+    ],
+    "wins": 89,
+    "ties": 9,
+    "losses": 22,
+    "wilcoxon_p": 1.3e-05
+   }
+  }
+ },
+ "nopyn_round": {
+  "called": 105,
+  "kept": 63
+ },
+ "mf1_kept": 53,
+ "mf1_rounds": 104,
+ "cf1_kept": 46,
+ "cf1_rounds": 84,
+ "repeats": {
+  "n": 32,
+  "per_rep": {
+   "0": {
+    "Pynguin": {
+     "mut": 31.2,
+     "wh": 0.34
+    },
+    "LLM-32B": {
+     "mut": 58.4,
+     "wh": 5.25
+    },
+    "EcoTG-k0": {
+     "mut": 67.4,
+     "wh": 5.6
+    },
+    "EcoTG-k1": {
+     "mut": 72.8,
+     "wh": 9.47
+    },
+    "EcoTG-k3": {
+     "mut": 75.2,
+     "wh": 15.74
+    },
+    "MF": {
+     "mut": 66.1,
+     "wh": 11.41
+    }
+   },
+   "1": {
+    "Pynguin": {
+     "mut": 31.4,
+     "wh": 0.14
+    },
+    "LLM-32B": {
+     "mut": 58.4,
+     "wh": 5.14
+    },
+    "EcoTG-k0": {
+     "mut": 65.7,
+     "wh": 5.28
+    },
+    "EcoTG-k1": {
+     "mut": 71.8,
+     "wh": 9.2
+    },
+    "EcoTG-k3": {
+     "mut": 76.1,
+     "wh": 16.18
+    },
+    "MF": {
+     "mut": 64.1,
+     "wh": 10.99
+    }
+   },
+   "2": {
+    "Pynguin": {
+     "mut": 29.0,
+     "wh": 0.25
+    },
+    "LLM-32B": {
+     "mut": 58.4,
+     "wh": 5.14
+    },
+    "EcoTG-k0": {
+     "mut": 65.2,
+     "wh": 5.4
+    },
+    "EcoTG-k1": {
+     "mut": 72.7,
+     "wh": 9.25
+    },
+    "EcoTG-k3": {
+     "mut": 75.9,
+     "wh": 15.79
+    },
+    "MF": {
+     "mut": 66.3,
+     "wh": 11.51
+    }
+   }
+  },
+  "k1_vs_MF": {
+   "0": {
+    "mut_score": {
+     "mean_ci": [
+      6.68,
+      0.09,
+      13.81
+     ],
+     "wins": 19,
+     "ties": 8,
+     "losses": 5,
+     "wilcoxon_p": 0.015
+    },
+    "line_cov": {
+     "mean_ci": [
+      6.09,
+      1.05,
+      11.58
+     ],
+     "wins": 10,
+     "ties": 19,
+     "losses": 3,
+     "wilcoxon_p": 0.026
+    },
+    "branch_cov": {
+     "mean_ci": [
+      7.42,
+      1.39,
+      13.88
+     ],
+     "wins": 10,
+     "ties": 20,
+     "losses": 2,
+     "wilcoxon_p": 0.027
+    },
+    "net_wh": {
+     "mean_ci": [
+      -1.94,
+      -3.43,
+      -0.57
+     ],
+     "wins": 15,
+     "ties": 2,
+     "losses": 15,
+     "wilcoxon_p": 0.12
+    }
+   },
+   "1": {
+    "mut_score": {
+     "mean_ci": [
+      7.74,
+      3.03,
+      13.41
+     ],
+     "wins": 22,
+     "ties": 5,
+     "losses": 5,
+     "wilcoxon_p": 0.001
+    },
+    "line_cov": {
+     "mean_ci": [
+      9.42,
+      4.58,
+      15.29
+     ],
+     "wins": 13,
+     "ties": 19,
+     "losses": 0,
+     "wilcoxon_p": 0.00024
+    },
+    "branch_cov": {
+     "mean_ci": [
+      10.28,
+      5.13,
+      16.25
+     ],
+     "wins": 14,
+     "ties": 18,
+     "losses": 0,
+     "wilcoxon_p": 0.00097
+    },
+    "net_wh": {
+     "mean_ci": [
+      -1.79,
+      -3.18,
+      -0.53
+     ],
+     "wins": 14,
+     "ties": 1,
+     "losses": 17,
+     "wilcoxon_p": 0.074
+    }
+   },
+   "2": {
+    "mut_score": {
+     "mean_ci": [
+      6.39,
+      0.63,
+      12.64
+     ],
+     "wins": 20,
+     "ties": 8,
+     "losses": 4,
+     "wilcoxon_p": 0.0036
+    },
+    "line_cov": {
+     "mean_ci": [
+      7.37,
+      3.04,
+      12.49
+     ],
+     "wins": 12,
+     "ties": 18,
+     "losses": 2,
+     "wilcoxon_p": 0.0019
+    },
+    "branch_cov": {
+     "mean_ci": [
+      8.71,
+      3.65,
+      14.68
+     ],
+     "wins": 11,
+     "ties": 20,
+     "losses": 1,
+     "wilcoxon_p": 0.0015
+    },
+    "net_wh": {
+     "mean_ci": [
+      -2.26,
+      -3.76,
+      -0.87
+     ],
+     "wins": 13,
+     "ties": 0,
+     "losses": 19,
+     "wilcoxon_p": 0.027
+    }
+   }
+  },
+  "func_sd": {
+   "Pynguin": 5.25,
+   "LLM-32B": 0.0,
+   "EcoTG-k0": 1.68,
+   "EcoTG-k1": 2.39,
+   "EcoTG-k3": 3.75,
+   "MF": 1.41
+  },
+  "func_cv_energy": {
+   "Pynguin": 28.8,
+   "LLM-32B": 1.8,
+   "EcoTG-k0": 3.8,
+   "EcoTG-k1": 3.1,
+   "EcoTG-k3": 4.8,
+   "MF": 1.6
+  },
+  "mean_range": {
+   "Pynguin": [
+    29.0,
+    31.4
+   ],
+   "LLM-32B": [
+    58.4,
+    58.4
+   ],
+   "EcoTG-k0": [
+    65.2,
+    67.4
+   ],
+   "EcoTG-k1": [
+    71.8,
+    72.8
+   ],
+   "EcoTG-k3": [
+    75.2,
+    76.1
+   ],
+   "MF": [
+    64.1,
+    66.3
+   ]
+  },
+  "wh_range": {
+   "Pynguin": [
+    0.14,
+    0.34
+   ],
+   "LLM-32B": [
+    5.14,
+    5.25
+   ],
+   "EcoTG-k0": [
+    5.28,
+    5.6
+   ],
+   "EcoTG-k1": [
+    9.2,
+    9.47
+   ],
+   "EcoTG-k3": [
+    15.74,
+    16.18
+   ],
+   "MF": [
+    10.99,
+    11.51
+   ]
+  },
+  "pooled_k1_vs_MF": {
+   "mut_score": {
+    "mean_ci": [
+     6.94,
+     1.85,
+     13.0
+    ],
+    "wins": 20,
+    "ties": 5,
+    "losses": 7,
+    "wilcoxon_p": 0.011
+   },
+   "line_cov": {
+    "mean_ci": [
+     7.63,
+     3.4,
+     12.64
+    ],
+    "wins": 13,
+    "ties": 19,
+    "losses": 0,
+    "wilcoxon_p": 0.00024
+   },
+   "branch_cov": {
+    "mean_ci": [
+     8.8,
+     3.77,
+     14.63
+    ],
+    "wins": 12,
+    "ties": 18,
+    "losses": 2,
+    "wilcoxon_p": 0.0023
+   },
+   "net_wh": {
+    "mean_ci": [
+     -2.0,
+     -3.42,
+     -0.69
+    ],
+    "wins": 12,
+    "ties": 1,
+    "losses": 19,
+    "wilcoxon_p": 0.034
+   }
+  }
+ },
+ "xfail": {
+  "CF": {
+   "passed": 3120,
+   "xfailed": 0,
+   "share_pct": 0.0,
+   "functions_with_xfail": 0
+  },
+  "CF-1R": {
+   "passed": 1244,
+   "xfailed": 0,
+   "share_pct": 0.0,
+   "functions_with_xfail": 0
+  },
+  "NoPyn-1R": {
+   "passed": 1395,
+   "xfailed": 0,
+   "share_pct": 0.0,
+   "functions_with_xfail": 0
+  },
+  "EcoTG-k0": {
+   "passed": 3405,
+   "xfailed": 481,
+   "share_pct": 12.4,
+   "functions_with_xfail": 171
+  },
+  "EcoTG-k1": {
+   "passed": 4384,
+   "xfailed": 479,
+   "share_pct": 9.8,
+   "functions_with_xfail": 170
+  },
+  "EcoTG-k2": {
+   "passed": 5003,
+   "xfailed": 479,
+   "share_pct": 8.7,
+   "functions_with_xfail": 170
+  },
+  "EcoTG-k3": {
+   "passed": 5231,
+   "xfailed": 479,
+   "share_pct": 8.4,
+   "functions_with_xfail": 170
+  },
+  "EcoTG-lam0.5": {
+   "passed": 5022,
+   "xfailed": 479,
+   "share_pct": 8.7,
+   "functions_with_xfail": 170
+  },
+  "EcoTG-lam1": {
+   "passed": 4858,
+   "xfailed": 479,
+   "share_pct": 9.0,
+   "functions_with_xfail": 170
+  },
+  "EcoTG-lam2": {
+   "passed": 4766,
+   "xfailed": 479,
+   "share_pct": 9.1,
+   "functions_with_xfail": 170
+  },
+  "EcoTG-stopfail": {
+   "passed": 4769,
+   "xfailed": 479,
+   "share_pct": 9.1,
+   "functions_with_xfail": 170
+  },
+  "MF": {
+   "passed": 3673,
+   "xfailed": 0,
+   "share_pct": 0.0,
+   "functions_with_xfail": 0
+  },
+  "MF-1R": {
+   "passed": 1414,
+   "xfailed": 0,
+   "share_pct": 0.0,
+   "functions_with_xfail": 0
+  },
+  "Pynguin": {
+   "passed": 1138,
+   "xfailed": 481,
+   "share_pct": 29.7,
+   "functions_with_xfail": 171
+  },
+  "LLM-32B": {
+   "passed": 2266,
+   "xfailed": 0,
+   "share_pct": 0.0,
+   "functions_with_xfail": 0
+  }
+ }
+}
+HOLM 38 {'EcoTG-k1 vs MF-1R': 1.2e-06, 'EcoTG-k1 vs CF-1R': 4.2e-07, 'EcoTG-k1 vs NoPyn-1R': 6.4e-08, 'NoPyn-1R vs MF-1R': 1.0, 'NoPyn-1R vs MF': 1.0, 'MF vs MF-1R': 0.005, 'CF vs CF-1R': 1.0, 'EcoTG-k1 vs MF': 9e-05, 'EcoTG-k0 vs MF': 0.14, 'EcoTG-k0 vs CF': 1.0, 'MF vs CF': 1.0, 'EcoTG-k3 vs EcoTG-k2': 0.00037, 'EcoTG-k1 vs CF': 3.8e-06}

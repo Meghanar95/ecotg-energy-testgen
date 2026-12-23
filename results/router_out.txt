@@ -1,0 +1,44 @@
+{
+ "functions": 100,
+ "surviving_internal_mutants": 1349,
+ "always_7B": {
+  "killed": 295,
+  "pct": 21.9,
+  "wh": 308.5,
+  "kills_per_wh": 0.96,
+  "no_usable_tests": 60
+ },
+ "always_32B": {
+  "killed": 546,
+  "pct": 40.5,
+  "wh": 436.5,
+  "kills_per_wh": 1.25,
+  "no_usable_tests": 30
+ },
+ "cascade_7B_then_32B": {
+  "killed": 453,
+  "pct": 33.6,
+  "wh": 547.9,
+  "kills_per_wh": 0.83
+ },
+ "oracle": {
+  "killed": 571,
+  "pct": 42.3,
+  "wh": 382.9,
+  "kills_per_wh": 1.49
+ },
+ "n_features": 19,
+ "functions_with_survivors": 94,
+ "auc_32B": {
+  "logistic": 0.48,
+  "random_forest": 0.57,
+  "gradient_boosting": 0.48
+ },
+ "max_abs_feature_corr_32B": 0.18,
+ "auc_7B": {
+  "logistic": 0.58,
+  "random_forest": 0.54,
+  "gradient_boosting": 0.49
+ },
+ "max_abs_feature_corr_7B": 0.28
+}

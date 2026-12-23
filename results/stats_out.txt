@@ -1,0 +1,390 @@
+{
+"n_functions": 300,
+"per_band": {
+"1": 75,
+"0": 75,
+"2": 75,
+"3": 75
+},
+"no_cr_mutants": 17
+}
+Pynguin          Wh   0.297  line  70.2  br  60.3  mut  26.2  tests   5.4  s   55.9
+LLM-32B          Wh   5.701  line  77.9  br  69.8  mut  53.1  tests   7.6  s   59.8
+EcoTG-k0         Wh   5.998  line  89.4  br  82.8  mut  59.8  tests  13.0  s  115.7
+CF               Wh   8.793  line  88.0  br  80.7  mut  62.5  tests  10.4  s   95.8
+EcoTG-k1         Wh   9.717  line  93.1  br  87.1  mut  66.5  tests  16.2  s  159.9
+MF               Wh  10.876  line  87.0  br  79.8  mut  63.6  tests  12.2  s  124.7
+EcoTG-stopfail   Wh  11.652  line  93.9  br  88.2  mut  67.9  tests  17.5  s  182.1
+EcoTG-lam2       Wh  12.935  line  93.8  br  88.0  mut  68.8  tests  17.5  s  198.5
+EcoTG-lam1       Wh  13.572  line  94.1  br  88.4  mut  68.9  tests  17.8  s  205.7
+EcoTG-k2         Wh  14.038  line  94.5  br  88.8  mut  69.7  tests  18.3  s  211.0
+EcoTG-lam0.5     Wh  14.365  line  94.3  br  88.6  mut  69.3  tests  18.3  s  215.2
+EcoTG-k3         Wh  16.438  line  94.7  br  89.3  mut  70.2  tests  19.0  s  238.6
+EcoTG-k0 vs MF           mut [-3.78, -6.04, -1.55] W/T/L 107/93/100 p=0.023  line [2.44, 0.04, 4.96] br [3.07, 0.42, 5.85]  Wh [-4.88, -5.35, -4.42] (-44.9%)
+EcoTG-k1 vs MF           mut [2.92, 1.12, 4.73] W/T/L 143/93/64 p=1e-05  line [6.09, 4.05, 8.33] br [7.37, 5.14, 9.75]  Wh [-1.16, -1.54, -0.79] (-10.7%)
+EcoTG-k2 vs MF           mut [6.1, 4.13, 8.09] W/T/L 165/86/49 p=7.9e-13  line [7.51, 5.42, 9.77] br [9.07, 6.83, 11.5]  Wh [3.16, 2.67, 3.66] (29.1%)
+EcoTG-k3 vs MF           mut [6.62, 4.52, 8.71] W/T/L 174/85/41 p=4.9e-15  line [7.74, 5.66, 10.01] br [9.51, 7.27, 11.94]  Wh [5.56, 5.02, 6.11] (51.1%)
+EcoTG-lam0.5 vs MF       mut [5.66, 3.56, 7.78] W/T/L 168/85/47 p=1e-11  line [7.29, 5.19, 9.58] br [8.82, 6.57, 11.25]  Wh [3.49, 2.91, 4.09] (32.1%)
+EcoTG-lam1 vs MF         mut [5.31, 3.23, 7.4] W/T/L 163/86/51 p=8.3e-11  line [7.13, 5.03, 9.4] br [8.62, 6.36, 11.07]  Wh [2.7, 2.11, 3.3] (24.8%)
+EcoTG-lam2 vs MF         mut [5.17, 3.01, 7.33] W/T/L 161/87/52 p=6e-10  line [6.81, 4.72, 9.05] br [8.21, 5.97, 10.64]  Wh [2.06, 1.47, 2.66] (18.9%)
+EcoTG-stopfail vs MF     mut [4.32, 2.48, 6.17] W/T/L 154/91/55 p=4.8e-09  line [6.9, 4.85, 9.16] br [8.42, 6.21, 10.83]  Wh [0.78, 0.37, 1.19] (7.1%)
+LLM-32B vs MF            mut [-10.53, -12.83, -8.39] W/T/L 8/166/126 p=6.3e-21  line [-9.07, -11.46, -6.88] br [-10.02, -12.49, -7.74]  Wh [-5.17, -5.65, -4.71] (-47.6%)
+LLM-32B vs CF            mut [-9.4, -11.52, -7.36] W/T/L 6/184/110 p=9.5e-19  line [-10.04, -12.66, -7.63] br [-10.96, -13.57, -8.47]  Wh [-3.09, -3.49, -2.71] (-35.2%)
+{
+"base_pynguin_wh": 0.297,
+"base_llm_wh": 5.701,
+"nothing_left_before_round1": 40,
+"round1_called": 257,
+"round1_kept": 116,
+"round1_mean_wh_when_called": 4.336,
+"llm_rounds_total": 628,
+"llm_rounds_kept": 232,
+"round_wh_total": 3129.2,
+"round_wh_failed": 1975.5,
+"fresh_rounds": 201,
+"fresh_kept": 59,
+"repeat_skipped": 1,
+"prompt_too_long": 3,
+"survivors_before_round1_mean": 7.27,
+"internal_mutants_mean": 17.68,
+"round_wh_failed_pct": 63.1
+}
+{
+"0": {
+"Pynguin": {
+"mut": 25.9,
+"wh": 0.39
+},
+"LLM-32B": {
+"mut": 56.6,
+"wh": 5.29
+},
+"MF": {
+"mut": 65.7,
+"wh": 10.31
+},
+"EcoTG-k0": {
+"mut": 62.8,
+"wh": 5.67
+},
+"EcoTG-k1": {
+"mut": 69.7,
+"wh": 9.43
+},
+"CF": {
+"mut": 64.5,
+"wh": 7.91
+},
+"cc_range": [
+10,
+10
+],
+"k1_vs_MF": {
+"mean_ci": [
+4.03,
+0.82,
+7.38
+],
+"wins": 33,
+"ties": 29,
+"losses": 13
+}
+},
+"1": {
+"Pynguin": {
+"mut": 29.7,
+"wh": 0.31
+},
+"LLM-32B": {
+"mut": 53.5,
+"wh": 5.44
+},
+"MF": {
+"mut": 64.7,
+"wh": 10.82
+},
+"EcoTG-k0": {
+"mut": 63.5,
+"wh": 5.75
+},
+"EcoTG-k1": {
+"mut": 69.2,
+"wh": 9.56
+},
+"CF": {
+"mut": 65.0,
+"wh": 8.32
+},
+"cc_range": [
+11,
+12
+],
+"k1_vs_MF": {
+"mean_ci": [
+4.47,
+0.37,
+8.74
+],
+"wins": 32,
+"ties": 30,
+"losses": 13
+}
+},
+"2": {
+"Pynguin": {
+"mut": 23.6,
+"wh": 0.21
+},
+"LLM-32B": {
+"mut": 59.1,
+"wh": 5.47
+},
+"MF": {
+"mut": 66.4,
+"wh": 9.64
+},
+"EcoTG-k0": {
+"mut": 62.2,
+"wh": 5.68
+},
+"EcoTG-k1": {
+"mut": 67.5,
+"wh": 9.13
+},
+"CF": {
+"mut": 66.0,
+"wh": 8.11
+},
+"cc_range": [
+13,
+15
+],
+"k1_vs_MF": {
+"mean_ci": [
+1.16,
+-2.43,
+4.29
+],
+"wins": 35,
+"ties": 22,
+"losses": 18
+}
+},
+"3": {
+"Pynguin": {
+"mut": 25.8,
+"wh": 0.28
+},
+"LLM-32B": {
+"mut": 43.0,
+"wh": 6.62
+},
+"MF": {
+"mut": 57.6,
+"wh": 12.73
+},
+"EcoTG-k0": {
+"mut": 50.8,
+"wh": 6.89
+},
+"EcoTG-k1": {
+"mut": 59.6,
+"wh": 10.76
+},
+"CF": {
+"mut": 54.3,
+"wh": 10.84
+},
+"cc_range": [
+16,
+51
+],
+"k1_vs_MF": {
+"mean_ci": [
+2.03,
+-1.33,
+5.39
+],
+"wins": 43,
+"ties": 12,
+"losses": 20
+}
+}
+}
+{
+ "energy_breakdown": {
+  "Pynguin": {
+   "gpu": -0.08,
+   "cpu": 0.378,
+   "net": 0.297,
+   "tokens": 0,
+   "calls": 0.0,
+   "gpu_share_pct": -26.9
+  },
+  "LLM-32B": {
+   "gpu": 5.201,
+   "cpu": 0.5,
+   "net": 5.701,
+   "tokens": 2266,
+   "calls": 2.71,
+   "gpu_share_pct": 91.2,
+   "wh_per_1k_tokens": 2.52
+  },
+  "CF": {
+   "gpu": 8.187,
+   "cpu": 0.606,
+   "net": 8.793,
+   "tokens": 3575,
+   "calls": 4.54,
+   "gpu_share_pct": 93.1,
+   "wh_per_1k_tokens": 2.46
+  },
+  "MF": {
+   "gpu": 10.324,
+   "cpu": 0.552,
+   "net": 10.876,
+   "tokens": 4530,
+   "calls": 5.14,
+   "gpu_share_pct": 94.9,
+   "wh_per_1k_tokens": 2.4
+  },
+  "EcoTG-1R": {
+   "gpu": 8.579,
+   "cpu": 1.138,
+   "net": 9.717,
+   "tokens": 3773,
+   "calls": 4.31,
+   "stage_pynguin": 0.297,
+   "stage_llm_base": 5.701,
+   "stage_round1": 3.719,
+   "gpu_share_pct": 88.3,
+   "wh_per_1k_tokens": null
+  }
+ },
+ "round1": {
+  "called": 257,
+  "kept": 116,
+  "wh_total": 1114.3,
+  "wh_failed": 605.9,
+  "analysis_only": 43,
+  "analysis_only_mean_wh": 0.032,
+  "wh_failed_pct": 54.4
+ },
+ "losses_vs_MF": {
+  "n": 64,
+  "mean": -14.19,
+  "median": -9.55,
+  "worst": -80.0,
+  "under5": 23,
+  "atleast10": 31,
+  "bands": {
+   "0": 13,
+   "1": 13,
+   "2": 18,
+   "3": 20
+  },
+  "round1": {
+   "kept": 38,
+   "failed": 26
+  },
+  "mf_kept_feedback": 57,
+  "mf_kept_feedback_all": 120,
+  "line_diff": -4.15,
+  "wh_diff": -3.91,
+  "mut": {
+   "LLM-32B": 42.3,
+   "EcoTG-k0": 47.4,
+   "EcoTG-k1": 59.1,
+   "EcoTG-k3": 66.1,
+   "MF": 73.3
+  },
+  "wh": {
+   "EcoTG-k1": 11.4,
+   "EcoTG-k3": 20.25,
+   "MF": 15.31
+  },
+  "mf_feedback_rounds": 2.09,
+  "mf_feedback_rounds_all": 1.3
+ }
+}
+{"module": "ult_14240", "func": "check_bracket_frompos", "cc": 10, "f_lines": 28, "cr_mutants": 147, "gen": {"Pynguin": {"net_wh": 0.36, "line_cov": 82.6, "branch_cov": 75.0, "mut_score": 50.3, "killed": 74.0}, "LLM-32B": {"net_wh": 3.64, "line_cov": 73.9, "branch_cov": 62.5, "mut_score": 19.0, "killed": 28.0}, "EcoTG-k0": {"net_wh": 4.0, "line_cov": 82.6, "branch_cov": 75.0, "mut_score": 50.3, "killed": 74.0}, "EcoTG-k1": {"net_wh": 8.84, "line_cov": 95.7, "branch_cov": 93.8, "mut_score": 72.8, "killed": 107.0}, "EcoTG-k3": {"net_wh": 16.14, "line_cov": 95.7, "branch_cov": 93.8, "mut_score": 72.8, "killed": 107.0}, "CF": {"net_wh": 8.23, "line_cov": 82.6, "branch_cov": 75.0, "mut_score": 43.5, "killed": 64.0}, "MF": {"net_wh": 9.63, "line_cov": 73.9, "branch_cov": 62.5, "mut_score": 19.0, "killed": 28.0}}, "rounds": [{"mode": "residual", "survivors": 12, "survivors_after": 5, "n_mutants": 19, "missing_lines": 4, "missing_branches": 4, "tokens": 2027, "llm_calls": 2, "net_wh": 4.84, "kept": true}, {"mode": "residual", "survivors": 5, "survivors_after": 5, "n_mutants": 19, "missing_lines": 1, "missing_branches": 1, "tokens": 1339, "llm_calls": 2, "net_wh": 3.25, "kept": false}, {"mode": "fresh", "survivors": 5, "survivors_after": 5, "n_mutants": 19, "missing_lines": 1, "missing_branches": 1, "tokens": 1704, "llm_calls": 3, "net_wh": 4.05, "kept": false}], "mf_feedback_kept": 0}
+{
+ "holm": {
+  "EcoTG-k0 vs MF": 0.069,
+  "EcoTG-k0 vs LLM-32B": 7.6e-26,
+  "EcoTG-k0 vs CF": 0.56,
+  "EcoTG-k1 vs MF": 5e-05,
+  "EcoTG-k1 vs LLM-32B": 4.6e-32,
+  "EcoTG-k1 vs CF": 2.3e-06,
+  "EcoTG-k2 vs MF": 1.1e-11,
+  "EcoTG-k2 vs LLM-32B": 6.4e-33,
+  "EcoTG-k2 vs CF": 2.2e-13,
+  "EcoTG-k3 vs MF": 8.8e-14,
+  "EcoTG-k3 vs LLM-32B": 2.5e-32,
+  "EcoTG-k3 vs CF": 1.4e-14,
+  "EcoTG-lam0.5 vs MF": 1.2e-10,
+  "EcoTG-lam0.5 vs LLM-32B": 3e-32,
+  "EcoTG-lam0.5 vs CF": 5.6e-12,
+  "EcoTG-lam1 vs MF": 8.3e-10,
+  "EcoTG-lam1 vs LLM-32B": 3.1e-32,
+  "EcoTG-lam1 vs CF": 3.6e-11,
+  "EcoTG-lam2 vs MF": 4.8e-09,
+  "EcoTG-lam2 vs LLM-32B": 4.2e-33,
+  "EcoTG-lam2 vs CF": 1.2e-10,
+  "EcoTG-stopfail vs MF": 3.4e-08,
+  "EcoTG-stopfail vs LLM-32B": 4.3e-32,
+  "EcoTG-stopfail vs CF": 2.2e-09,
+  "LLM-32B vs MF": 1.4e-19,
+  "LLM-32B vs CF": 2e-17,
+  "MF vs CF": 0.56,
+  "EcoTG-k1 vs EcoTG-k0": 2.4e-17,
+  "EcoTG-k2 vs EcoTG-k1": 9.3e-12,
+  "EcoTG-k3 vs EcoTG-k2": 0.00018,
+  "EcoTG-k0 vs Pynguin": 2.5e-39
+ },
+ "noninf": {
+  "EcoTG-k0 vs MF": -5.66,
+  "EcoTG-k0 vs CF": -4.49,
+  "EcoTG-k1 vs MF": 1.42,
+  "EcoTG-k1 vs CF": 2.1
+ },
+ "complementarity": {
+  "mean_gain_over_best_part": 2.09,
+  "n_gain_gt_0.05": 137,
+  "n_pynguin_better": 61,
+  "br_gain_over_best_part": 1.22
+ },
+ "baselines": {
+  "CF": {
+   "followup_share_pct": 35.2,
+   "rounds": 299,
+   "kept": 134,
+   "failed_pct": 55.2,
+   "max_rounds_used": 3
+  },
+  "MF": {
+   "followup_share_pct": 47.6,
+   "rounds": 390,
+   "kept": 165,
+   "failed_pct": 57.7,
+   "max_rounds_used": 3
+  }
+ },
+ "limits": {
+  "g4_answers_hit_limit_fns": 48,
+  "g4_prompt_too_long_fns": 1,
+  "fewer_than_20_internal_mutants": 89,
+  "internal_mutants_min": 0,
+  "func_share_of_module_median": 0.977,
+  "func_ge_80pct_of_module": 241
+ },
+ "k0_vs_cf_dist": {
+  "median": 0.0,
+  "q10": -43.7,
+  "q90": 0.0,
+  "min": -88.1,
+  "max": 79.3,
+  "n_le_-20": 42
+ },
+ "unique_modules": 300
+}
