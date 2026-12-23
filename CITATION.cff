@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite the paper and this archive."
+title: "Replication package for EcoTG: Energy-Aware Hybrid Unit Test Generation with Search-Based and LLM Tiers"
+type: software
+authors:
+  - family-names: "R"
+    given-names: "Meghana"
+    affiliation: "Nitte Meenakshi Institute of Technology, Nitte (Deemed to be University), Bengaluru; Visvesvaraya Technological University, Belagavi"
+  - family-names: "Pareek"
+    given-names: "Piyush Kumar"
+    affiliation: "Nitte Meenakshi Institute of Technology, Nitte (Deemed to be University), Bengaluru; Visvesvaraya Technological University, Belagavi"
+repository-code: "https://github.com/Meghanar95/ecotg-energy-testgen"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"
+keywords:
+  - unit test generation
+  - large language models
+  - energy efficiency
+  - green software engineering
+  - search-based testing
+  - mutation testing
+  - Python
